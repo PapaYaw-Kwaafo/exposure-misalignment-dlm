@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the manuscript and this software."
+title: "Code for: Distributed lag distortion under spatiotemporal exposure misalignment: a finite window decomposition with application to satellite sea surface temperature"
+type: software
+authors:
+  - family-names: "Awuah-Mensah"
+    given-names: "Yaw Kwaafo"
+    affiliation: "Edith Cowan University"
+license: MIT
+version: "0.2.0"
+keywords:
+  - change of support
+  - distributed lag models
+  - errors in variables
+  - finite section representation
+  - remote sensing
+  - spatial misalignment
+  - temporal smoothing
