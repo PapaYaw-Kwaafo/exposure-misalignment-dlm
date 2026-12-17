@@ -1,0 +1,453 @@
+subsite_id,subsite,site,flag1,flag2,flag4_above_33C,flag4_below_16C,flag_missing,flag4_within_16_33C,flag4_value_missing,flag_other,n_total,n_flag4,pct_flag4,pct_below_16C,scope,analysis_subsite
+3673,MERMAIDLAGSL1,Mermaid Reef,511080,9908,0,0,0,0,0,0,520988,0,0,0,all_hours_all_deployments,TRUE
+3674,MERMAIDOUTSL1,Mermaid Reef,372741,8221,11,0,0,0,0,0,380973,11,0.00288734372252102,0,all_hours_all_deployments,TRUE
+3675,CLERKELAGSL1,Clerke Reef,715371,14611,18,0,0,0,0,0,730000,18,0.00246575342465753,0,all_hours_all_deployments,TRUE
+3726,NINGSL1,Mangrove Bay,3841,143,0,0,0,0,0,0,3984,0,0,0,all_hours_all_deployments,FALSE
+3791,AHCHONGFL1,Ah Chong Is,10264,296,0,0,0,0,0,0,10560,0,0,0,all_hours_all_deployments,FALSE
+3974,SCOTT_RPO_3,Scott Reef,38782,18098,0,0,0,0,0,0,56880,0,0,0,all_hours_all_deployments,FALSE
+3975,SCOTT_RPO_4,Scott Reef,36878,20002,0,0,0,0,0,0,56880,0,0,0,all_hours_all_deployments,FALSE
+3976,SCOTT_RPO_5,Scott Reef,21532,35348,0,0,0,0,0,0,56880,0,0,0,all_hours_all_deployments,FALSE
+3988,SCOTTSL1,Scott Reef,278033,21764,0,0,0,0,0,0,299797,0,0,0,all_hours_all_deployments,TRUE
+3989,SCOTTSL3,Scott Reef,352672,14576,0,0,0,0,0,0,367248,0,0,0,all_hours_all_deployments,TRUE
+3990,SCOTTSS2,Scott Reef,88600,1570,1,0,0,0,0,0,90171,1,0.00110900400350445,0,all_hours_all_deployments,TRUE
+3991,SCOTTSS1,Scott Reef,217297,6335,0,0,0,0,0,0,223632,0,0,0,all_hours_all_deployments,TRUE
+3992,SCOTT_SL4,Scott Reef,307973,11930,0,0,8681,0,0,0,328584,0,0,0,all_hours_all_deployments,TRUE
+3993,SCOTTSL2,Scott Reef,268117,11099,0,0,0,0,0,0,279216,0,0,0,all_hours_all_deployments,TRUE
+4016,CLERKEOUTSL1,Clerke Reef,445185,5572,11,0,0,0,0,0,450768,11,0.00244027970042239,0,all_hours_all_deployments,TRUE
+5471,TRIMOUILLEFL1,Vodka Beach,18945,159,0,0,0,0,0,0,19104,0,0,0,all_hours_all_deployments,TRUE
+5472,CARFL1,Cartier,25377,159,0,0,0,0,0,0,25536,0,0,0,all_hours_all_deployments,TRUE
+5473,ASHSL1,Ashmore,7572,204,0,0,0,0,0,0,7776,0,0,0,all_hours_all_deployments,FALSE
+5474,ASHSL2,Ashmore,137653,9515,0,0,0,0,0,0,147168,0,0,0,all_hours_all_deployments,TRUE
+5475,TRIMOUILLESL1,Vodka Beach,18875,229,0,0,0,0,0,0,19104,0,0,0,all_hours_all_deployments,TRUE
+5476,TRIMOUILLEDSL1,Vodka Beach,16024,200,0,0,0,0,0,0,16224,0,0,0,all_hours_all_deployments,FALSE
+5477,CARFL2,Cartier,25139,397,0,0,0,0,0,0,25536,0,0,0,all_hours_all_deployments,TRUE
+5904,CARSL1,Cartier,75195,1269,0,0,0,0,0,0,76464,0,0,0,all_hours_all_deployments,TRUE
+5905,ASHSL4,Ashmore,132043,4469,0,0,0,0,0,0,136512,0,0,0,all_hours_all_deployments,TRUE
+6219,SCOTT_RPO_2,Scott Reef,48808,14552,0,0,0,0,0,0,63360,0,0,0,all_hours_all_deployments,FALSE
+6220,SCOTT_RPO_1,Scott Reef,26482,30399,0,0,0,0,0,0,56881,0,0,0,all_hours_all_deployments,FALSE
+6341,ASHSL3,Ashmore,118010,3958,0,0,0,0,0,0,121968,0,0,0,all_hours_all_deployments,TRUE
+6354,AHCHONGFL2,Ah Chong Is,15781,347,0,0,0,0,0,0,16128,0,0,0,all_hours_all_deployments,FALSE
+6355,AHCHONGSL1,Ah Chong Is,18812,340,0,0,0,0,0,0,19152,0,0,0,all_hours_all_deployments,TRUE
+9127,IMPERIEUSELAGSL1,Imperieuse Reef,596260,20858,28,0,0,0,0,0,617146,28,0.0045370139318735,0,all_hours_all_deployments,TRUE
+9850,LOWENDALSL1,SE Lowendal,93086,6658,0,0,0,0,0,0,99744,0,0,0,all_hours_all_deployments,TRUE
+9858,EDUGONGSL1,E Dugong Reef,84945,6975,0,0,0,0,0,0,91920,0,0,0,all_hours_all_deployments,TRUE
+9860,LOWENDALFL1,S Lowendal,7217,895,0,0,0,0,0,0,8112,0,0,0,all_hours_all_deployments,FALSE
+9862,BARROWSHOALFL1,Central E Barrow Island Shoals,44064,8928,0,0,0,0,0,0,52992,0,0,0,all_hours_all_deployments,TRUE
+9864,BATMANFL1,S Batman Reef,60682,13622,0,0,0,0,0,0,74304,0,0,0,all_hours_all_deployments,TRUE
+9868,WAHCHONGSL1,W Ah Chong Is,117801,6191,0,0,88,0,0,0,124080,0,0,0,all_hours_all_deployments,TRUE
+9870,LOWENDALSL2,E Lowendal,86394,10581,0,0,33,0,0,0,97008,0,0,0,all_hours_all_deployments,TRUE
+9872,BRIDLEDSL1,NE of Bridled Is,52478,6130,0,0,0,0,0,0,58608,0,0,0,all_hours_all_deployments,FALSE
+9912,14MLELGER,Ningaloo Reef,246589,9507,15,0,136,0,0,0,256247,15,0.00585372706802421,0,all_hours_all_deployments,TRUE
+10156,IMPERIEUSEOUTSL1,Imperieuse Reef,540773,11534,0,0,0,0,0,0,552307,0,0,0,all_hours_all_deployments,TRUE
+10275,AHCHONGSL2,Ah Chong Is,41029,3035,0,0,0,0,0,0,44064,0,0,0,all_hours_all_deployments,FALSE
+10315,ASHDSL5,Ashmore,59804,1108,0,0,0,0,0,0,60912,0,0,0,all_hours_all_deployments,FALSE
+10695,STEPHCHA1,Stephensons Channel,105661,1627,0,0,88,0,0,0,107376,0,0,0,all_hours_all_deployments,TRUE
+10775,LOWENDALSL1S,SE Lowendal,17563,2549,0,0,0,0,0,0,20112,0,0,0,all_hours_all_deployments,TRUE
+11916,WONNFL1,Wonnich Reef,52594,6166,0,0,88,0,0,0,58848,0,0,0,all_hours_all_deployments,TRUE
+11975,BUNDFL1,Bundegi,179567,17622,0,0,213,0,0,0,197402,0,0,0,all_hours_all_deployments,TRUE
+11976,CORALFL1,Coral Bay,189352,21242,0,0,1086,0,0,0,211680,0,0,0,all_hours_all_deployments,TRUE
+11977,GNARFL1,Gnaraloo Bay,140275,4949,32,10,126,0,0,0,145392,42,0.0288874215912843,0.00687795752173435,all_hours_all_deployments,TRUE
+11978,TANDFL1,Tandabiddi,139247,36570,0,0,1159,0,0,0,176976,0,0,0,all_hours_all_deployments,TRUE
+11979,NMUIRFL1,Nth Muiron,143703,8615,0,0,274,0,0,0,152592,0,0,0,all_hours_all_deployments,TRUE
+12035,SCOTT_SS3,Scott Reef,336748,9950,0,44543,0,0,0,0,391241,44543,11.3850542248895,11.3850542248895,all_hours_all_deployments,TRUE
+12055,BECHER,Becher Pt SZ,70090,7476,0,6491,39,0,0,0,84096,6491,7.7185597412481,7.7185597412481,all_hours_all_deployments,TRUE
+12057,PENGUIN,Penguin Is East,101728,3076,0,11839,89,0,0,0,116732,11839,10.1420347462564,10.1420347462564,all_hours_all_deployments,TRUE
+12155,SHARKFL1,Shark Bay,84862,28898,0,0,0,0,0,0,113760,0,0,0,all_hours_all_deployments,TRUE
+12596,HAMPOOLFL1,Hamelin Pool,147238,2279,0,14252,401,0,0,0,164170,14252,8.68124505086191,8.68124505086191,all_hours_all_deployments,TRUE
+12635,NAMBUNGFL1,Nambung Bay,90520,17275,0,4047,109,0,0,0,111951,4047,3.61497440844655,3.61497440844655,all_hours_all_deployments,FALSE
+12636,PUMPKINFL1,Pumpkin Hollow,127029,14380,0,1928,636,0,0,0,143973,1928,1.3391399776347,1.3391399776347,all_hours_all_deployments,FALSE
+12637,NTHFISHFL1,Nth Fishermans Is,123954,21623,0,1008,104,0,0,0,146689,1008,0.68716809031352,0.68716809031352,all_hours_all_deployments,FALSE
+13215,BIRD,Bird Island,73892,4026,0,2808,154,0,0,0,80880,2808,3.47181008902077,3.47181008902077,all_hours_all_deployments,FALSE
+13275,SCOTTNR1,Scott Reef,102966,714,0,0,0,0,0,0,103680,0,0,0,all_hours_all_deployments,TRUE
+13355,GEOBAYFL1,Geographe Bay,15784,1347,0,10701,56,0,0,0,27888,10701,38.3713425129088,38.3713425129088,all_hours_all_deployments,FALSE
+13356,CANALFL1,Canal Rocks,25338,550,0,556,52,0,0,0,26496,556,2.09842995169082,2.09842995169082,all_hours_all_deployments,FALSE
+13357,COWBAYFL1,Cowaramup Bay,36574,3720,0,160,58,0,0,0,40512,160,0.394944707740916,0.394944707740916,all_hours_all_deployments,FALSE
+13358,HAMBAYFL1,Hamelin Bay,7199,821,0,0,44,0,0,0,8064,0,0,0,all_hours_all_deployments,FALSE
+13375,BURNSFL1,Burns Rock,46587,1710,0,4547,52,0,0,0,52896,4547,8.5961131276467,8.5961131276467,all_hours_all_deployments,FALSE
+13515,DENHAM1,Denham,63453,5066,0,1165,60,0,0,0,69744,1165,1.6703945859142,1.6703945859142,all_hours_all_deployments,TRUE
+13516,REDCLIFFE1,Redcliffe Bay,52343,1755,0,122,212,0,0,0,54432,122,0.224132863021752,0.224132863021752,all_hours_all_deployments,TRUE
+13517,FLINDERSBAY1,Flinders Bay,69245,2393,0,3993,49,0,0,0,75680,3993,5.27616279069768,5.27616279069768,all_hours_all_deployments,FALSE
+13975,SANDPT1,Sandy Point,40410,2579,0,0,1603,0,0,0,44592,0,0,0,all_hours_all_deployments,FALSE
+13976,TURTLEFL1,Turtle Bay,19468,188,0,0,24,0,0,0,19680,0,0,0,all_hours_all_deployments,FALSE
+14055,SAILFISH,Sailfish Reef,67304,960,0,0,88,0,0,0,68352,0,0,0,all_hours_all_deployments,FALSE
+14056,ENDERBY,Enderby Is,66291,1877,0,0,88,0,0,0,68256,0,0,0,all_hours_all_deployments,FALSE
+14057,NEREGNARD,NE Regnard,66811,781,0,0,88,0,0,0,67680,0,0,0,all_hours_all_deployments,FALSE
+14058,HAMMERSLEY,Hammersley Shoals,81573,2315,24,0,88,0,0,0,84000,24,0.0285714285714286,0,all_hours_all_deployments,FALSE
+14099,BALFOUR1,Balfour Point,45683,5109,0,0,88,0,0,0,50880,0,0,0,all_hours_all_deployments,FALSE
+14116,CENTAUR1,Centaur Reef,60500,2506,0,2266,44,0,0,0,65316,2266,3.46928777022475,3.46928777022475,all_hours_all_deployments,FALSE
+14455,NEHATPOINT,NE Hat Point,17426,46,0,0,0,0,0,0,17472,0,0,0,all_hours_all_deployments,FALSE
+14456,CAPVOLT,Cape Voltaire,17568,48,0,0,0,0,0,0,17616,0,0,0,all_hours_all_deployments,FALSE
+14457,CRYHEAD,Crystal Head,16896,720,0,0,0,0,0,0,17616,0,0,0,all_hours_all_deployments,FALSE
+14458,BUFFON,Buffon Island,17499,453,0,0,0,0,0,0,17952,0,0,0,all_hours_all_deployments,FALSE
+14855,WINDERABANDI,Ningaloo Reef,118849,39688,18,565,0,0,0,0,159120,583,0.366390145801911,0.35507792860734,all_hours_all_deployments,TRUE
+14856,TANTABIDDI_SL1,Ningaloo Reef,199100,14132,32,0,0,0,0,0,213264,32,0.0150048765848901,0,all_hours_all_deployments,TRUE
+14857,TANTABIDDI_3,Ningaloo Reef,297404,47848,0,0,0,0,0,0,345252,0,0,0,all_hours_all_deployments,TRUE
+14858,BUNDEGI_BR,Ningaloo Reef,217980,79960,31,0,0,0,0,0,297971,31,0.0104036970040709,0,all_hours_all_deployments,TRUE
+14859,CORALBAY_2,Ningaloo Reef,130396,28277,15,0,0,0,0,0,158688,15,0.00945251058681186,0,all_hours_all_deployments,TRUE
+14862,ELLES_MA,Ningaloo Reef,209577,95061,17,0,0,0,0,0,304655,17,0.00558008238827526,0,all_hours_all_deployments,TRUE
+14995,MERMAID_M12_BB,Mermaid Reef,869213,25218,0,0,0,0,0,0,894431,0,0,0,all_hours_all_deployments,TRUE
+14996,MERMAID_M12_BT,Mermaid Reef,868564,25723,0,0,0,0,0,0,894287,0,0,0,all_hours_all_deployments,TRUE
+14997,MERMAID_M11_BB,Mermaid Reef,99171,608,0,0,0,0,0,0,99779,0,0,0,all_hours_all_deployments,TRUE
+14998,MERMAID_M11_BT,Mermaid Reef,604062,25926,0,0,0,0,0,0,629988,0,0,0,all_hours_all_deployments,TRUE
+14999,MERMAID_RS1_1_6m,Mermaid Reef,714335,93023,1,0,0,0,0,0,807359,1,0.000123860636965712,0,all_hours_all_deployments,TRUE
+15000,MERMAID_RS1_1_3m,Mermaid Reef,205651,1132,0,0,0,0,0,0,206783,0,0,0,all_hours_all_deployments,TRUE
+15001,CLERKE_RS2_1_6m,Clerke Reef,237595,2309,0,0,0,0,0,0,239904,0,0,0,all_hours_all_deployments,TRUE
+15002,CLERKE_RS2_1_3m,Clerke Reef,557850,84246,0,0,0,0,0,0,642096,0,0,0,all_hours_all_deployments,TRUE
+15003,IMPERIEUSE_RS3_1_3m,Imperieuse Reef,310703,67584,0,0,0,0,0,0,378287,0,0,0,all_hours_all_deployments,TRUE
+15004,IMPERIEUSE_RS3_1_6m,Imperieuse Reef,417885,96195,0,0,0,0,0,0,514080,0,0,0,all_hours_all_deployments,TRUE
+15005,CLERKE_C13_BT,Clerke Reef,577899,66771,18,0,0,0,0,0,644688,18,0.0027920482465937,0,all_hours_all_deployments,TRUE
+15006,CLERKE_C13_BB,Clerke Reef,946553,113165,0,0,0,0,0,0,1059718,0,0,0,all_hours_all_deployments,TRUE
+15007,CLERKE_C20_BT,Clerke Reef,495954,74574,0,0,0,0,0,0,570528,0,0,0,all_hours_all_deployments,TRUE
+15015,IMPERIEUSE_I13_BT,Imperieuse Reef,483921,56079,0,0,0,0,0,0,540000,0,0,0,all_hours_all_deployments,TRUE
+15016,CLERKE_RS2_S_3m,Clerke Reef,514083,91725,0,0,0,0,0,0,605808,0,0,0,all_hours_all_deployments,TRUE
+15017,CLERKE_RS2_S_6m,Clerke Reef,454282,79958,0,0,0,0,0,0,534240,0,0,0,all_hours_all_deployments,TRUE
+15018,MERMAID_RS1_S_3m,Mermaid Reef,75169,555,0,0,0,0,0,0,75724,0,0,0,all_hours_all_deployments,FALSE
+15019,MERMAID_RS1_S_6m,Mermaid Reef,579711,67134,0,0,0,0,0,0,646845,0,0,0,all_hours_all_deployments,TRUE
+15035,CLERKE_C20_BB,Clerke Reef,519016,51512,0,0,0,0,0,0,570528,0,0,0,all_hours_all_deployments,TRUE
+15055,ASHMORE_A1_3m,Ashmore,229904,71776,0,0,0,0,0,0,301680,0,0,0,all_hours_all_deployments,TRUE
+15056,ASHMORE_A1_6m,Ashmore,68906,2086,0,0,0,0,0,0,70992,0,0,0,all_hours_all_deployments,FALSE
+15057,ASHMORE_A5_6m,Ashmore,279218,15118,0,0,0,0,0,0,294336,0,0,0,all_hours_all_deployments,FALSE
+15058,ASHMORE_A8_3m,Ashmore,23513,1975,0,0,0,0,0,0,25488,0,0,0,all_hours_all_deployments,FALSE
+15059,ASHMORE_A8_6m,Ashmore,68086,1898,0,0,0,0,0,0,69984,0,0,0,all_hours_all_deployments,FALSE
+15061,ASHMORE_A5_3m,Ashmore,225991,23129,0,0,0,0,0,0,249120,0,0,0,all_hours_all_deployments,FALSE
+15075,SCOTT_NL_M23_BB,Scott Reef,205223,6313,0,0,0,0,0,0,211536,0,0,0,all_hours_all_deployments,TRUE
+15077,SCOTT_SRLGB,Scott Reef,252756,15047,0,0,0,0,0,0,267803,0,0,0,all_hours_all_deployments,FALSE
+15115,Ngamagoon,Dampier Peninsula,339614,27132,742,0,0,0,0,0,367488,742,0.201911354928596,0,all_hours_all_deployments,TRUE
+15116,Ngayini,Dampier Peninsula,58838,634,0,0,0,0,0,0,59472,0,0,0,all_hours_all_deployments,TRUE
+15117,Jorrol_2019,Dampier Peninsula,239184,4130,30,0,0,0,0,0,243344,30,0.0123282267078703,0,all_hours_all_deployments,TRUE
+15375,Jorrol,Dampier Peninsula,99505,1295,0,0,0,0,0,0,100800,0,0,0,all_hours_all_deployments,TRUE
+15376,Borrogoron,Dampier Peninsula,219163,14526,167,0,0,0,0,0,233856,167,0.0714114668856048,0,all_hours_all_deployments,TRUE
+15576,Burnside Island,Exmouth Gulf,44453,4505,0,2,0,0,0,0,48960,2,0.00408496732026144,0.00408496732026144,all_hours_all_deployments,FALSE
+15577,Somerville Island,Exmouth Gulf,49339,2498,3,0,0,0,0,0,51840,3,0.00578703703703704,0,all_hours_all_deployments,FALSE
+15616,ASHMORE_A4_6m,Ashmore,68507,457,0,0,0,0,0,0,68964,0,0,0,all_hours_all_deployments,FALSE
+15617,ASHMORE_A7b_3m,Ashmore,241679,6001,0,0,0,0,0,0,247680,0,0,0,all_hours_all_deployments,FALSE
+15618,MERMAID_RL1_N,Mermaid Reef,50433,2415,0,0,0,0,0,0,52848,0,0,0,all_hours_all_deployments,TRUE
+15619,MERMAID_RL1_S_BT,Mermaid Reef,26480,736,0,0,0,0,0,0,27216,0,0,0,all_hours_all_deployments,FALSE
+15620,MERMAID_RL1_S_BB,Mermaid Reef,26619,597,0,0,0,0,0,0,27216,0,0,0,all_hours_all_deployments,FALSE
+15736,Jigoorloon,Dampier Peninsula,54941,3086,5,0,0,0,0,0,58032,5,0.00861593603529087,0,all_hours_all_deployments,TRUE
+3673,MERMAIDLAGSL1,Mermaid Reef,171447,2258,0,0,0,0,0,0,173705,0,0,0,night_all_deployments,TRUE
+3674,MERMAIDOUTSL1,Mermaid Reef,125135,1894,4,0,0,0,0,0,127033,4,0.0031487881101761,0,night_all_deployments,TRUE
+3675,CLERKELAGSL1,Clerke Reef,240177,3210,0,0,0,0,0,0,243387,0,0,0,night_all_deployments,TRUE
+3726,NINGSL1,Mangrove Bay,1295,33,0,0,0,0,0,0,1328,0,0,0,night_all_deployments,FALSE
+3791,AHCHONGFL1,Ah Chong Is,3428,92,0,0,0,0,0,0,3520,0,0,0,night_all_deployments,FALSE
+3974,SCOTT_RPO_3,Scott Reef,13198,5762,0,0,0,0,0,0,18960,0,0,0,night_all_deployments,FALSE
+3975,SCOTT_RPO_4,Scott Reef,12233,6727,0,0,0,0,0,0,18960,0,0,0,night_all_deployments,FALSE
+3976,SCOTT_RPO_5,Scott Reef,7792,11168,0,0,0,0,0,0,18960,0,0,0,night_all_deployments,FALSE
+3988,SCOTTSL1,Scott Reef,92648,7277,0,0,0,0,0,0,99925,0,0,0,night_all_deployments,TRUE
+3989,SCOTTSL3,Scott Reef,118409,4007,0,0,0,0,0,0,122416,0,0,0,night_all_deployments,TRUE
+3990,SCOTTSS2,Scott Reef,29716,336,0,0,0,0,0,0,30052,0,0,0,night_all_deployments,TRUE
+3991,SCOTTSS1,Scott Reef,72574,1970,0,0,0,0,0,0,74544,0,0,0,night_all_deployments,TRUE
+3992,SCOTT_SL4,Scott Reef,102101,4535,0,0,2892,0,0,0,109528,0,0,0,night_all_deployments,TRUE
+3993,SCOTTSL2,Scott Reef,89358,3714,0,0,0,0,0,0,93072,0,0,0,night_all_deployments,TRUE
+4016,CLERKEOUTSL1,Clerke Reef,149025,1231,0,0,0,0,0,0,150256,0,0,0,night_all_deployments,TRUE
+5471,TRIMOUILLEFL1,Vodka Beach,6318,50,0,0,0,0,0,0,6368,0,0,0,night_all_deployments,TRUE
+5472,CARFL1,Cartier,8463,49,0,0,0,0,0,0,8512,0,0,0,night_all_deployments,TRUE
+5473,ASHSL1,Ashmore,2524,68,0,0,0,0,0,0,2592,0,0,0,night_all_deployments,FALSE
+5474,ASHSL2,Ashmore,46327,2729,0,0,0,0,0,0,49056,0,0,0,night_all_deployments,TRUE
+5475,TRIMOUILLESL1,Vodka Beach,6307,61,0,0,0,0,0,0,6368,0,0,0,night_all_deployments,TRUE
+5476,TRIMOUILLEDSL1,Vodka Beach,5327,81,0,0,0,0,0,0,5408,0,0,0,night_all_deployments,FALSE
+5477,CARFL2,Cartier,8388,124,0,0,0,0,0,0,8512,0,0,0,night_all_deployments,TRUE
+5904,CARSL1,Cartier,25159,329,0,0,0,0,0,0,25488,0,0,0,night_all_deployments,TRUE
+5905,ASHSL4,Ashmore,43601,1903,0,0,0,0,0,0,45504,0,0,0,night_all_deployments,TRUE
+6219,SCOTT_RPO_2,Scott Reef,16608,4512,0,0,0,0,0,0,21120,0,0,0,night_all_deployments,FALSE
+6220,SCOTT_RPO_1,Scott Reef,9298,9663,0,0,0,0,0,0,18961,0,0,0,night_all_deployments,FALSE
+6341,ASHSL3,Ashmore,39329,1327,0,0,0,0,0,0,40656,0,0,0,night_all_deployments,TRUE
+6354,AHCHONGFL2,Ah Chong Is,5221,155,0,0,0,0,0,0,5376,0,0,0,night_all_deployments,FALSE
+6355,AHCHONGSL1,Ah Chong Is,6269,115,0,0,0,0,0,0,6384,0,0,0,night_all_deployments,TRUE
+9127,IMPERIEUSELAGSL1,Imperieuse Reef,198897,6817,0,0,0,0,0,0,205714,0,0,0,night_all_deployments,TRUE
+9850,LOWENDALSL1,SE Lowendal,31503,1745,0,0,0,0,0,0,33248,0,0,0,night_all_deployments,TRUE
+9858,EDUGONGSL1,E Dugong Reef,29142,1498,0,0,0,0,0,0,30640,0,0,0,night_all_deployments,TRUE
+9860,LOWENDALFL1,S Lowendal,2557,147,0,0,0,0,0,0,2704,0,0,0,night_all_deployments,FALSE
+9862,BARROWSHOALFL1,Central E Barrow Island Shoals,15286,2378,0,0,0,0,0,0,17664,0,0,0,night_all_deployments,TRUE
+9864,BATMANFL1,S Batman Reef,21223,3545,0,0,0,0,0,0,24768,0,0,0,night_all_deployments,TRUE
+9868,WAHCHONGSL1,W Ah Chong Is,39368,1968,0,0,24,0,0,0,41360,0,0,0,night_all_deployments,TRUE
+9870,LOWENDALSL2,E Lowendal,29077,3255,0,0,4,0,0,0,32336,0,0,0,night_all_deployments,TRUE
+9872,BRIDLEDSL1,NE of Bridled Is,17846,1690,0,0,0,0,0,0,19536,0,0,0,night_all_deployments,FALSE
+9912,14MLELGER,Ningaloo Reef,82833,2547,0,0,24,0,0,0,85404,0,0,0,night_all_deployments,TRUE
+10156,IMPERIEUSEOUTSL1,Imperieuse Reef,181259,2830,0,0,0,0,0,0,184089,0,0,0,night_all_deployments,TRUE
+10275,AHCHONGSL2,Ah Chong Is,13862,826,0,0,0,0,0,0,14688,0,0,0,night_all_deployments,FALSE
+10315,ASHDSL5,Ashmore,19912,392,0,0,0,0,0,0,20304,0,0,0,night_all_deployments,FALSE
+10695,STEPHCHA1,Stephensons Channel,35479,289,0,0,24,0,0,0,35792,0,0,0,night_all_deployments,TRUE
+10775,LOWENDALSL1S,SE Lowendal,6033,671,0,0,0,0,0,0,6704,0,0,0,night_all_deployments,TRUE
+11916,WONNFL1,Wonnich Reef,18644,948,0,0,24,0,0,0,19616,0,0,0,night_all_deployments,TRUE
+11975,BUNDFL1,Bundegi,61932,3791,0,0,81,0,0,0,65804,0,0,0,night_all_deployments,TRUE
+11976,CORALFL1,Coral Bay,62595,7567,0,0,398,0,0,0,70560,0,0,0,night_all_deployments,TRUE
+11977,GNARFL1,Gnaraloo Bay,47353,1038,0,1,72,0,0,0,48464,1,0.0020633872565203,0.0020633872565203,night_all_deployments,TRUE
+11978,TANDFL1,Tandabiddi,44474,14112,0,0,406,0,0,0,58992,0,0,0,night_all_deployments,TRUE
+11979,NMUIRFL1,Nth Muiron,47826,2928,0,0,110,0,0,0,50864,0,0,0,night_all_deployments,TRUE
+12035,SCOTT_SS3,Scott Reef,112286,3284,0,14844,0,0,0,0,130414,14844,11.3822135660282,11.3822135660282,night_all_deployments,TRUE
+12055,BECHER,Becher Pt SZ,24884,982,0,2142,24,0,0,0,28032,2142,7.64126712328767,7.64126712328767,night_all_deployments,TRUE
+12057,PENGUIN,Penguin Is East,34174,630,0,4064,48,0,0,0,38916,4064,10.4430054476308,10.4430054476308,night_all_deployments,TRUE
+12155,SHARKFL1,Shark Bay,32920,5000,0,0,0,0,0,0,37920,0,0,0,night_all_deployments,TRUE
+12596,HAMPOOLFL1,Hamelin Pool,49156,409,0,5030,126,0,0,0,54721,5030,9.19208347800662,9.19208347800662,night_all_deployments,TRUE
+12635,NAMBUNGFL1,Nambung Bay,32816,3048,0,1392,60,0,0,0,37316,1392,3.73030335512917,3.73030335512917,night_all_deployments,FALSE
+12636,PUMPKINFL1,Pumpkin Hollow,44825,2212,0,727,224,0,0,0,47988,727,1.5149620738518,1.5149620738518,night_all_deployments,FALSE
+12637,NTHFISHFL1,Nth Fishermans Is,46235,2248,0,365,48,0,0,0,48896,365,0.746482329842932,0.746482329842932,night_all_deployments,FALSE
+13215,BIRD,Bird Island,25188,822,0,890,60,0,0,0,26960,890,3.30118694362018,3.30118694362018,night_all_deployments,FALSE
+13275,SCOTTNR1,Scott Reef,34350,210,0,0,0,0,0,0,34560,0,0,0,night_all_deployments,TRUE
+13355,GEOBAYFL1,Geographe Bay,5424,83,0,3765,24,0,0,0,9296,3765,40.5012908777969,40.5012908777969,night_all_deployments,FALSE
+13356,CANALFL1,Canal Rocks,8506,45,0,257,24,0,0,0,8832,257,2.9098731884058,2.9098731884058,night_all_deployments,FALSE
+13357,COWBAYFL1,Cowaramup Bay,12331,1096,0,53,24,0,0,0,13504,53,0.392476303317536,0.392476303317536,night_all_deployments,FALSE
+13358,HAMBAYFL1,Hamelin Bay,2525,139,0,0,24,0,0,0,2688,0,0,0,night_all_deployments,FALSE
+13375,BURNSFL1,Burns Rock,15660,335,0,1613,24,0,0,0,17632,1613,9.14813974591651,9.14813974591651,night_all_deployments,FALSE
+13515,DENHAM1,Denham,21541,1270,0,401,36,0,0,0,23248,401,1.724879559532,1.724879559532,night_all_deployments,TRUE
+13516,REDCLIFFE1,Redcliffe Bay,17902,130,0,40,72,0,0,0,18144,40,0.220458553791887,0.220458553791887,night_all_deployments,TRUE
+13517,FLINDERSBAY1,Flinders Bay,23110,241,0,1865,24,0,0,0,25240,1865,7.38906497622821,7.38906497622821,night_all_deployments,FALSE
+13975,SANDPT1,Sandy Point,14098,234,0,0,532,0,0,0,14864,0,0,0,night_all_deployments,FALSE
+13976,TURTLEFL1,Turtle Bay,6516,20,0,0,24,0,0,0,6560,0,0,0,night_all_deployments,FALSE
+14055,SAILFISH,Sailfish Reef,22563,197,0,0,24,0,0,0,22784,0,0,0,night_all_deployments,FALSE
+14056,ENDERBY,Enderby Is,22376,352,0,0,24,0,0,0,22752,0,0,0,night_all_deployments,FALSE
+14057,NEREGNARD,NE Regnard,22251,285,0,0,24,0,0,0,22560,0,0,0,night_all_deployments,FALSE
+14058,HAMMERSLEY,Hammersley Shoals,27234,742,0,0,24,0,0,0,28000,0,0,0,night_all_deployments,FALSE
+14099,BALFOUR1,Balfour Point,16401,535,0,0,24,0,0,0,16960,0,0,0,night_all_deployments,FALSE
+14116,CENTAUR1,Centaur Reef,20611,353,0,788,12,0,0,0,21764,788,3.62065796728543,3.62065796728543,night_all_deployments,FALSE
+14455,NEHATPOINT,NE Hat Point,5804,20,0,0,0,0,0,0,5824,0,0,0,night_all_deployments,FALSE
+14456,CAPVOLT,Cape Voltaire,5859,13,0,0,0,0,0,0,5872,0,0,0,night_all_deployments,FALSE
+14457,CRYHEAD,Crystal Head,5735,137,0,0,0,0,0,0,5872,0,0,0,night_all_deployments,FALSE
+14458,BUFFON,Buffon Island,5901,83,0,0,0,0,0,0,5984,0,0,0,night_all_deployments,FALSE
+14855,WINDERABANDI,Ningaloo Reef,46239,6607,0,194,0,0,0,0,53040,194,0.365761689291101,0.365761689291101,night_all_deployments,TRUE
+14856,TANTABIDDI_SL1,Ningaloo Reef,67070,4018,0,0,0,0,0,0,71088,0,0,0,night_all_deployments,TRUE
+14857,TANTABIDDI_3,Ningaloo Reef,98497,16609,0,0,0,0,0,0,115106,0,0,0,night_all_deployments,TRUE
+14858,BUNDEGI_BR,Ningaloo Reef,80818,18653,1,0,0,0,0,0,99472,1,0.00100530802637928,0,night_all_deployments,TRUE
+14859,CORALBAY_2,Ningaloo Reef,47864,5032,0,0,0,0,0,0,52896,0,0,0,night_all_deployments,TRUE
+14862,ELLES_MA,Ningaloo Reef,85107,16484,0,0,0,0,0,0,101591,0,0,0,night_all_deployments,TRUE
+14995,MERMAID_M12_BB,Mermaid Reef,290750,7393,0,0,0,0,0,0,298143,0,0,0,night_all_deployments,TRUE
+14996,MERMAID_M12_BT,Mermaid Reef,294882,3213,0,0,0,0,0,0,298095,0,0,0,night_all_deployments,TRUE
+14997,MERMAID_M11_BB,Mermaid Reef,33032,227,0,0,0,0,0,0,33259,0,0,0,night_all_deployments,TRUE
+14998,MERMAID_M11_BT,Mermaid Reef,205731,4264,0,0,0,0,0,0,209995,0,0,0,night_all_deployments,TRUE
+14999,MERMAID_RS1_1_6m,Mermaid Reef,241806,27313,0,0,0,0,0,0,269119,0,0,0,night_all_deployments,TRUE
+15000,MERMAID_RS1_1_3m,Mermaid Reef,68631,296,0,0,0,0,0,0,68927,0,0,0,night_all_deployments,TRUE
+15001,CLERKE_RS2_1_6m,Clerke Reef,79279,689,0,0,0,0,0,0,79968,0,0,0,night_all_deployments,TRUE
+15002,CLERKE_RS2_1_3m,Clerke Reef,193161,20871,0,0,0,0,0,0,214032,0,0,0,night_all_deployments,TRUE
+15003,IMPERIEUSE_RS3_1_3m,Imperieuse Reef,105635,20460,0,0,0,0,0,0,126095,0,0,0,night_all_deployments,TRUE
+15004,IMPERIEUSE_RS3_1_6m,Imperieuse Reef,144809,26551,0,0,0,0,0,0,171360,0,0,0,night_all_deployments,TRUE
+15005,CLERKE_C13_BT,Clerke Reef,203360,11536,0,0,0,0,0,0,214896,0,0,0,night_all_deployments,TRUE
+15006,CLERKE_C13_BB,Clerke Reef,327549,25647,0,0,0,0,0,0,353196,0,0,0,night_all_deployments,TRUE
+15007,CLERKE_C20_BT,Clerke Reef,178806,11370,0,0,0,0,0,0,190176,0,0,0,night_all_deployments,TRUE
+15015,IMPERIEUSE_I13_BT,Imperieuse Reef,169935,10065,0,0,0,0,0,0,180000,0,0,0,night_all_deployments,TRUE
+15016,CLERKE_RS2_S_3m,Clerke Reef,174357,27579,0,0,0,0,0,0,201936,0,0,0,night_all_deployments,TRUE
+15017,CLERKE_RS2_S_6m,Clerke Reef,154142,23938,0,0,0,0,0,0,178080,0,0,0,night_all_deployments,TRUE
+15018,MERMAID_RS1_S_3m,Mermaid Reef,25013,224,0,0,0,0,0,0,25237,0,0,0,night_all_deployments,FALSE
+15019,MERMAID_RS1_S_6m,Mermaid Reef,195717,19897,0,0,0,0,0,0,215614,0,0,0,night_all_deployments,TRUE
+15035,CLERKE_C20_BB,Clerke Reef,176857,13319,0,0,0,0,0,0,190176,0,0,0,night_all_deployments,TRUE
+15055,ASHMORE_A1_3m,Ashmore,79689,20871,0,0,0,0,0,0,100560,0,0,0,night_all_deployments,TRUE
+15056,ASHMORE_A1_6m,Ashmore,23024,640,0,0,0,0,0,0,23664,0,0,0,night_all_deployments,FALSE
+15057,ASHMORE_A5_6m,Ashmore,91600,6512,0,0,0,0,0,0,98112,0,0,0,night_all_deployments,FALSE
+15058,ASHMORE_A8_3m,Ashmore,7744,752,0,0,0,0,0,0,8496,0,0,0,night_all_deployments,FALSE
+15059,ASHMORE_A8_6m,Ashmore,22639,689,0,0,0,0,0,0,23328,0,0,0,night_all_deployments,FALSE
+15061,ASHMORE_A5_3m,Ashmore,74273,8767,0,0,0,0,0,0,83040,0,0,0,night_all_deployments,FALSE
+15075,SCOTT_NL_M23_BB,Scott Reef,69120,1392,0,0,0,0,0,0,70512,0,0,0,night_all_deployments,TRUE
+15077,SCOTT_SRLGB,Scott Reef,85774,3432,0,0,0,0,0,0,89206,0,0,0,night_all_deployments,FALSE
+15115,Ngamagoon,Dampier Peninsula,114400,8071,25,0,0,0,0,0,122496,25,0.0204088296760711,0,night_all_deployments,TRUE
+15116,Ngayini,Dampier Peninsula,19705,119,0,0,0,0,0,0,19824,0,0,0,night_all_deployments,TRUE
+15117,Jorrol_2019,Dampier Peninsula,80560,518,10,0,0,0,0,0,81088,10,0.0123322809786898,0,night_all_deployments,TRUE
+15375,Jorrol,Dampier Peninsula,33364,236,0,0,0,0,0,0,33600,0,0,0,night_all_deployments,TRUE
+15376,Borrogoron,Dampier Peninsula,75053,2886,13,0,0,0,0,0,77952,13,0.0166769293924466,0,night_all_deployments,TRUE
+15576,Burnside Island,Exmouth Gulf,14752,1567,0,1,0,0,0,0,16320,1,0.00612745098039216,0.00612745098039216,night_all_deployments,FALSE
+15577,Somerville Island,Exmouth Gulf,16811,469,0,0,0,0,0,0,17280,0,0,0,night_all_deployments,FALSE
+15616,ASHMORE_A4_6m,Ashmore,22784,203,0,0,0,0,0,0,22987,0,0,0,night_all_deployments,FALSE
+15617,ASHMORE_A7b_3m,Ashmore,80328,2232,0,0,0,0,0,0,82560,0,0,0,night_all_deployments,FALSE
+15618,MERMAID_RL1_N,Mermaid Reef,17001,615,0,0,0,0,0,0,17616,0,0,0,night_all_deployments,TRUE
+15619,MERMAID_RL1_S_BT,Mermaid Reef,8949,123,0,0,0,0,0,0,9072,0,0,0,night_all_deployments,FALSE
+15620,MERMAID_RL1_S_BB,Mermaid Reef,8951,121,0,0,0,0,0,0,9072,0,0,0,night_all_deployments,FALSE
+15736,Jigoorloon,Dampier Peninsula,18684,660,0,0,0,0,0,0,19344,0,0,0,night_all_deployments,TRUE
+3673,MERMAIDLAGSL1,Mermaid Reef,154864,2137,0,0,0,0,0,0,157001,0,0,0,night_ever_eligible_deps,TRUE
+3674,MERMAIDOUTSL1,Mermaid Reef,108430,1799,4,0,0,0,0,0,110233,4,0.00362867743779086,0,night_ever_eligible_deps,TRUE
+3675,CLERKELAGSL1,Clerke Reef,240177,3210,0,0,0,0,0,0,243387,0,0,0,night_ever_eligible_deps,TRUE
+3726,NINGSL1,Mangrove Bay,1295,33,0,0,0,0,0,0,1328,0,0,0,night_ever_eligible_deps,FALSE
+3791,AHCHONGFL1,Ah Chong Is,3428,92,0,0,0,0,0,0,3520,0,0,0,night_ever_eligible_deps,FALSE
+3975,SCOTT_RPO_4,Scott Reef,12233,6727,0,0,0,0,0,0,18960,0,0,0,night_ever_eligible_deps,FALSE
+3988,SCOTTSL1,Scott Reef,92648,7277,0,0,0,0,0,0,99925,0,0,0,night_ever_eligible_deps,TRUE
+3989,SCOTTSL3,Scott Reef,118409,4007,0,0,0,0,0,0,122416,0,0,0,night_ever_eligible_deps,TRUE
+3990,SCOTTSS2,Scott Reef,29716,336,0,0,0,0,0,0,30052,0,0,0,night_ever_eligible_deps,TRUE
+3991,SCOTTSS1,Scott Reef,72574,1970,0,0,0,0,0,0,74544,0,0,0,night_ever_eligible_deps,TRUE
+3992,SCOTT_SL4,Scott Reef,102101,4535,0,0,2892,0,0,0,109528,0,0,0,night_ever_eligible_deps,TRUE
+3993,SCOTTSL2,Scott Reef,89358,3714,0,0,0,0,0,0,93072,0,0,0,night_ever_eligible_deps,TRUE
+4016,CLERKEOUTSL1,Clerke Reef,129168,960,0,0,0,0,0,0,130128,0,0,0,night_ever_eligible_deps,TRUE
+5471,TRIMOUILLEFL1,Vodka Beach,6318,50,0,0,0,0,0,0,6368,0,0,0,night_ever_eligible_deps,TRUE
+5472,CARFL1,Cartier,8463,49,0,0,0,0,0,0,8512,0,0,0,night_ever_eligible_deps,TRUE
+5473,ASHSL1,Ashmore,2524,68,0,0,0,0,0,0,2592,0,0,0,night_ever_eligible_deps,FALSE
+5474,ASHSL2,Ashmore,46327,2729,0,0,0,0,0,0,49056,0,0,0,night_ever_eligible_deps,TRUE
+5475,TRIMOUILLESL1,Vodka Beach,6307,61,0,0,0,0,0,0,6368,0,0,0,night_ever_eligible_deps,TRUE
+5477,CARFL2,Cartier,8388,124,0,0,0,0,0,0,8512,0,0,0,night_ever_eligible_deps,TRUE
+5904,CARSL1,Cartier,25159,329,0,0,0,0,0,0,25488,0,0,0,night_ever_eligible_deps,TRUE
+5905,ASHSL4,Ashmore,43601,1903,0,0,0,0,0,0,45504,0,0,0,night_ever_eligible_deps,TRUE
+6219,SCOTT_RPO_2,Scott Reef,16608,4512,0,0,0,0,0,0,21120,0,0,0,night_ever_eligible_deps,FALSE
+6220,SCOTT_RPO_1,Scott Reef,9298,9663,0,0,0,0,0,0,18961,0,0,0,night_ever_eligible_deps,FALSE
+6341,ASHSL3,Ashmore,39329,1327,0,0,0,0,0,0,40656,0,0,0,night_ever_eligible_deps,TRUE
+6354,AHCHONGFL2,Ah Chong Is,5221,155,0,0,0,0,0,0,5376,0,0,0,night_ever_eligible_deps,FALSE
+6355,AHCHONGSL1,Ah Chong Is,6269,115,0,0,0,0,0,0,6384,0,0,0,night_ever_eligible_deps,TRUE
+9127,IMPERIEUSELAGSL1,Imperieuse Reef,198897,6817,0,0,0,0,0,0,205714,0,0,0,night_ever_eligible_deps,TRUE
+9850,LOWENDALSL1,SE Lowendal,27461,1419,0,0,0,0,0,0,28880,0,0,0,night_ever_eligible_deps,TRUE
+9858,EDUGONGSL1,E Dugong Reef,24923,1205,0,0,0,0,0,0,26128,0,0,0,night_ever_eligible_deps,TRUE
+9860,LOWENDALFL1,S Lowendal,2557,147,0,0,0,0,0,0,2704,0,0,0,night_ever_eligible_deps,FALSE
+9862,BARROWSHOALFL1,Central E Barrow Island Shoals,15286,2378,0,0,0,0,0,0,17664,0,0,0,night_ever_eligible_deps,TRUE
+9864,BATMANFL1,S Batman Reef,21223,3545,0,0,0,0,0,0,24768,0,0,0,night_ever_eligible_deps,TRUE
+9868,WAHCHONGSL1,W Ah Chong Is,39368,1968,0,0,24,0,0,0,41360,0,0,0,night_ever_eligible_deps,TRUE
+9870,LOWENDALSL2,E Lowendal,25284,2632,0,0,4,0,0,0,27920,0,0,0,night_ever_eligible_deps,TRUE
+9872,BRIDLEDSL1,NE of Bridled Is,13984,1136,0,0,0,0,0,0,15120,0,0,0,night_ever_eligible_deps,FALSE
+9912,14MLELGER,Ningaloo Reef,82833,2547,0,0,24,0,0,0,85404,0,0,0,night_ever_eligible_deps,TRUE
+10156,IMPERIEUSEOUTSL1,Imperieuse Reef,158978,2695,0,0,0,0,0,0,161673,0,0,0,night_ever_eligible_deps,TRUE
+10275,AHCHONGSL2,Ah Chong Is,13862,826,0,0,0,0,0,0,14688,0,0,0,night_ever_eligible_deps,FALSE
+10695,STEPHCHA1,Stephensons Channel,35479,289,0,0,24,0,0,0,35792,0,0,0,night_ever_eligible_deps,TRUE
+10775,LOWENDALSL1S,SE Lowendal,6033,671,0,0,0,0,0,0,6704,0,0,0,night_ever_eligible_deps,TRUE
+11916,WONNFL1,Wonnich Reef,18644,948,0,0,24,0,0,0,19616,0,0,0,night_ever_eligible_deps,TRUE
+11975,BUNDFL1,Bundegi,56428,3599,0,0,81,0,0,0,60108,0,0,0,night_ever_eligible_deps,TRUE
+11976,CORALFL1,Coral Bay,51668,6382,0,0,398,0,0,0,58448,0,0,0,night_ever_eligible_deps,TRUE
+11977,GNARFL1,Gnaraloo Bay,42901,1010,0,1,72,0,0,0,43984,1,0.00227355401964351,0.00227355401964351,night_ever_eligible_deps,TRUE
+11978,TANDFL1,Tandabiddi,35656,11218,0,0,406,0,0,0,47280,0,0,0,night_ever_eligible_deps,TRUE
+11979,NMUIRFL1,Nth Muiron,47826,2928,0,0,110,0,0,0,50864,0,0,0,night_ever_eligible_deps,TRUE
+12035,SCOTT_SS3,Scott Reef,112286,3284,0,14844,0,0,0,0,130414,14844,11.3822135660282,11.3822135660282,night_ever_eligible_deps,TRUE
+12055,BECHER,Becher Pt SZ,20294,821,0,877,24,0,0,0,22016,877,3.98346656976744,3.98346656976744,night_ever_eligible_deps,TRUE
+12057,PENGUIN,Penguin Is East,29780,535,0,2537,48,0,0,0,32900,2537,7.7112462006079,7.7112462006079,night_ever_eligible_deps,TRUE
+12155,SHARKFL1,Shark Bay,16479,2481,0,0,0,0,0,0,18960,0,0,0,night_ever_eligible_deps,TRUE
+12596,HAMPOOLFL1,Hamelin Pool,49156,409,0,5030,126,0,0,0,54721,5030,9.19208347800662,9.19208347800662,night_ever_eligible_deps,TRUE
+13275,SCOTTNR1,Scott Reef,34350,210,0,0,0,0,0,0,34560,0,0,0,night_ever_eligible_deps,TRUE
+13515,DENHAM1,Denham,21541,1270,0,401,36,0,0,0,23248,401,1.724879559532,1.724879559532,night_ever_eligible_deps,TRUE
+13516,REDCLIFFE1,Redcliffe Bay,17902,130,0,40,72,0,0,0,18144,40,0.220458553791887,0.220458553791887,night_ever_eligible_deps,TRUE
+14855,WINDERABANDI,Ningaloo Reef,46239,6607,0,194,0,0,0,0,53040,194,0.365761689291101,0.365761689291101,night_ever_eligible_deps,TRUE
+14856,TANTABIDDI_SL1,Ningaloo Reef,67070,4018,0,0,0,0,0,0,71088,0,0,0,night_ever_eligible_deps,TRUE
+14857,TANTABIDDI_3,Ningaloo Reef,98497,16609,0,0,0,0,0,0,115106,0,0,0,night_ever_eligible_deps,TRUE
+14858,BUNDEGI_BR,Ningaloo Reef,80818,18653,1,0,0,0,0,0,99472,1,0.00100530802637928,0,night_ever_eligible_deps,TRUE
+14859,CORALBAY_2,Ningaloo Reef,47864,5032,0,0,0,0,0,0,52896,0,0,0,night_ever_eligible_deps,TRUE
+14862,ELLES_MA,Ningaloo Reef,85107,16484,0,0,0,0,0,0,101591,0,0,0,night_ever_eligible_deps,TRUE
+14995,MERMAID_M12_BB,Mermaid Reef,290750,7393,0,0,0,0,0,0,298143,0,0,0,night_ever_eligible_deps,TRUE
+14996,MERMAID_M12_BT,Mermaid Reef,294882,3213,0,0,0,0,0,0,298095,0,0,0,night_ever_eligible_deps,TRUE
+14997,MERMAID_M11_BB,Mermaid Reef,33032,227,0,0,0,0,0,0,33259,0,0,0,night_ever_eligible_deps,TRUE
+14998,MERMAID_M11_BT,Mermaid Reef,205731,4264,0,0,0,0,0,0,209995,0,0,0,night_ever_eligible_deps,TRUE
+14999,MERMAID_RS1_1_6m,Mermaid Reef,241806,27313,0,0,0,0,0,0,269119,0,0,0,night_ever_eligible_deps,TRUE
+15000,MERMAID_RS1_1_3m,Mermaid Reef,68631,296,0,0,0,0,0,0,68927,0,0,0,night_ever_eligible_deps,TRUE
+15001,CLERKE_RS2_1_6m,Clerke Reef,79279,689,0,0,0,0,0,0,79968,0,0,0,night_ever_eligible_deps,TRUE
+15002,CLERKE_RS2_1_3m,Clerke Reef,193161,20871,0,0,0,0,0,0,214032,0,0,0,night_ever_eligible_deps,TRUE
+15003,IMPERIEUSE_RS3_1_3m,Imperieuse Reef,105635,20460,0,0,0,0,0,0,126095,0,0,0,night_ever_eligible_deps,TRUE
+15004,IMPERIEUSE_RS3_1_6m,Imperieuse Reef,144809,26551,0,0,0,0,0,0,171360,0,0,0,night_ever_eligible_deps,TRUE
+15005,CLERKE_C13_BT,Clerke Reef,203360,11536,0,0,0,0,0,0,214896,0,0,0,night_ever_eligible_deps,TRUE
+15006,CLERKE_C13_BB,Clerke Reef,327549,25647,0,0,0,0,0,0,353196,0,0,0,night_ever_eligible_deps,TRUE
+15007,CLERKE_C20_BT,Clerke Reef,178806,11370,0,0,0,0,0,0,190176,0,0,0,night_ever_eligible_deps,TRUE
+15015,IMPERIEUSE_I13_BT,Imperieuse Reef,169935,10065,0,0,0,0,0,0,180000,0,0,0,night_ever_eligible_deps,TRUE
+15016,CLERKE_RS2_S_3m,Clerke Reef,174357,27579,0,0,0,0,0,0,201936,0,0,0,night_ever_eligible_deps,TRUE
+15017,CLERKE_RS2_S_6m,Clerke Reef,154142,23938,0,0,0,0,0,0,178080,0,0,0,night_ever_eligible_deps,TRUE
+15018,MERMAID_RS1_S_3m,Mermaid Reef,25013,224,0,0,0,0,0,0,25237,0,0,0,night_ever_eligible_deps,FALSE
+15019,MERMAID_RS1_S_6m,Mermaid Reef,195717,19897,0,0,0,0,0,0,215614,0,0,0,night_ever_eligible_deps,TRUE
+15035,CLERKE_C20_BB,Clerke Reef,176857,13319,0,0,0,0,0,0,190176,0,0,0,night_ever_eligible_deps,TRUE
+15055,ASHMORE_A1_3m,Ashmore,79689,20871,0,0,0,0,0,0,100560,0,0,0,night_ever_eligible_deps,TRUE
+15056,ASHMORE_A1_6m,Ashmore,23024,640,0,0,0,0,0,0,23664,0,0,0,night_ever_eligible_deps,FALSE
+15057,ASHMORE_A5_6m,Ashmore,91600,6512,0,0,0,0,0,0,98112,0,0,0,night_ever_eligible_deps,FALSE
+15058,ASHMORE_A8_3m,Ashmore,7744,752,0,0,0,0,0,0,8496,0,0,0,night_ever_eligible_deps,FALSE
+15059,ASHMORE_A8_6m,Ashmore,22639,689,0,0,0,0,0,0,23328,0,0,0,night_ever_eligible_deps,FALSE
+15061,ASHMORE_A5_3m,Ashmore,74273,8767,0,0,0,0,0,0,83040,0,0,0,night_ever_eligible_deps,FALSE
+15075,SCOTT_NL_M23_BB,Scott Reef,69120,1392,0,0,0,0,0,0,70512,0,0,0,night_ever_eligible_deps,TRUE
+15077,SCOTT_SRLGB,Scott Reef,85774,3432,0,0,0,0,0,0,89206,0,0,0,night_ever_eligible_deps,FALSE
+15115,Ngamagoon,Dampier Peninsula,114400,8071,25,0,0,0,0,0,122496,25,0.0204088296760711,0,night_ever_eligible_deps,TRUE
+15116,Ngayini,Dampier Peninsula,19705,119,0,0,0,0,0,0,19824,0,0,0,night_ever_eligible_deps,TRUE
+15117,Jorrol_2019,Dampier Peninsula,80560,518,10,0,0,0,0,0,81088,10,0.0123322809786898,0,night_ever_eligible_deps,TRUE
+15375,Jorrol,Dampier Peninsula,33364,236,0,0,0,0,0,0,33600,0,0,0,night_ever_eligible_deps,TRUE
+15376,Borrogoron,Dampier Peninsula,75053,2886,13,0,0,0,0,0,77952,13,0.0166769293924466,0,night_ever_eligible_deps,TRUE
+15576,Burnside Island,Exmouth Gulf,14752,1567,0,1,0,0,0,0,16320,1,0.00612745098039216,0.00612745098039216,night_ever_eligible_deps,FALSE
+15577,Somerville Island,Exmouth Gulf,16811,469,0,0,0,0,0,0,17280,0,0,0,night_ever_eligible_deps,FALSE
+15616,ASHMORE_A4_6m,Ashmore,22784,203,0,0,0,0,0,0,22987,0,0,0,night_ever_eligible_deps,FALSE
+15617,ASHMORE_A7b_3m,Ashmore,80328,2232,0,0,0,0,0,0,82560,0,0,0,night_ever_eligible_deps,FALSE
+15618,MERMAID_RL1_N,Mermaid Reef,17001,615,0,0,0,0,0,0,17616,0,0,0,night_ever_eligible_deps,TRUE
+15619,MERMAID_RL1_S_BT,Mermaid Reef,8949,123,0,0,0,0,0,0,9072,0,0,0,night_ever_eligible_deps,FALSE
+15620,MERMAID_RL1_S_BB,Mermaid Reef,8951,121,0,0,0,0,0,0,9072,0,0,0,night_ever_eligible_deps,FALSE
+15736,Jigoorloon,Dampier Peninsula,18684,660,0,0,0,0,0,0,19344,0,0,0,night_ever_eligible_deps,TRUE
+3673,MERMAIDLAGSL1,Mermaid Reef,154864,2137,0,0,0,0,0,0,157001,0,0,0,night_eligible_days,TRUE
+3674,MERMAIDOUTSL1,Mermaid Reef,108430,1799,4,0,0,0,0,0,110233,4,0.00362867743779086,0,night_eligible_days,TRUE
+3675,CLERKELAGSL1,Clerke Reef,240177,3210,0,0,0,0,0,0,243387,0,0,0,night_eligible_days,TRUE
+3726,NINGSL1,Mangrove Bay,1295,33,0,0,0,0,0,0,1328,0,0,0,night_eligible_days,FALSE
+3791,AHCHONGFL1,Ah Chong Is,3428,92,0,0,0,0,0,0,3520,0,0,0,night_eligible_days,FALSE
+3975,SCOTT_RPO_4,Scott Reef,12233,6727,0,0,0,0,0,0,18960,0,0,0,night_eligible_days,FALSE
+3988,SCOTTSL1,Scott Reef,92648,7277,0,0,0,0,0,0,99925,0,0,0,night_eligible_days,TRUE
+3989,SCOTTSL3,Scott Reef,118409,4007,0,0,0,0,0,0,122416,0,0,0,night_eligible_days,TRUE
+3990,SCOTTSS2,Scott Reef,29716,336,0,0,0,0,0,0,30052,0,0,0,night_eligible_days,TRUE
+3991,SCOTTSS1,Scott Reef,72574,1970,0,0,0,0,0,0,74544,0,0,0,night_eligible_days,TRUE
+3992,SCOTT_SL4,Scott Reef,102101,4535,0,0,0,0,0,0,106636,0,0,0,night_eligible_days,TRUE
+3993,SCOTTSL2,Scott Reef,89358,3714,0,0,0,0,0,0,93072,0,0,0,night_eligible_days,TRUE
+4016,CLERKEOUTSL1,Clerke Reef,129168,960,0,0,0,0,0,0,130128,0,0,0,night_eligible_days,TRUE
+5471,TRIMOUILLEFL1,Vodka Beach,6318,50,0,0,0,0,0,0,6368,0,0,0,night_eligible_days,TRUE
+5472,CARFL1,Cartier,8463,49,0,0,0,0,0,0,8512,0,0,0,night_eligible_days,TRUE
+5473,ASHSL1,Ashmore,2524,68,0,0,0,0,0,0,2592,0,0,0,night_eligible_days,FALSE
+5474,ASHSL2,Ashmore,46327,2729,0,0,0,0,0,0,49056,0,0,0,night_eligible_days,TRUE
+5475,TRIMOUILLESL1,Vodka Beach,6307,61,0,0,0,0,0,0,6368,0,0,0,night_eligible_days,TRUE
+5477,CARFL2,Cartier,8388,124,0,0,0,0,0,0,8512,0,0,0,night_eligible_days,TRUE
+5904,CARSL1,Cartier,25159,329,0,0,0,0,0,0,25488,0,0,0,night_eligible_days,TRUE
+5905,ASHSL4,Ashmore,43601,1903,0,0,0,0,0,0,45504,0,0,0,night_eligible_days,TRUE
+6219,SCOTT_RPO_2,Scott Reef,16608,4512,0,0,0,0,0,0,21120,0,0,0,night_eligible_days,FALSE
+6220,SCOTT_RPO_1,Scott Reef,9298,9663,0,0,0,0,0,0,18961,0,0,0,night_eligible_days,FALSE
+6341,ASHSL3,Ashmore,39329,1327,0,0,0,0,0,0,40656,0,0,0,night_eligible_days,TRUE
+6354,AHCHONGFL2,Ah Chong Is,5221,155,0,0,0,0,0,0,5376,0,0,0,night_eligible_days,FALSE
+6355,AHCHONGSL1,Ah Chong Is,6269,115,0,0,0,0,0,0,6384,0,0,0,night_eligible_days,TRUE
+9127,IMPERIEUSELAGSL1,Imperieuse Reef,198897,6817,0,0,0,0,0,0,205714,0,0,0,night_eligible_days,TRUE
+9850,LOWENDALSL1,SE Lowendal,27461,1419,0,0,0,0,0,0,28880,0,0,0,night_eligible_days,TRUE
+9858,EDUGONGSL1,E Dugong Reef,24923,1205,0,0,0,0,0,0,26128,0,0,0,night_eligible_days,TRUE
+9860,LOWENDALFL1,S Lowendal,2557,147,0,0,0,0,0,0,2704,0,0,0,night_eligible_days,FALSE
+9862,BARROWSHOALFL1,Central E Barrow Island Shoals,15286,2378,0,0,0,0,0,0,17664,0,0,0,night_eligible_days,TRUE
+9864,BATMANFL1,S Batman Reef,21223,3545,0,0,0,0,0,0,24768,0,0,0,night_eligible_days,TRUE
+9868,WAHCHONGSL1,W Ah Chong Is,39368,1968,0,0,0,0,0,0,41336,0,0,0,night_eligible_days,TRUE
+9870,LOWENDALSL2,E Lowendal,25284,2632,0,0,0,0,0,0,27916,0,0,0,night_eligible_days,TRUE
+9872,BRIDLEDSL1,NE of Bridled Is,13984,1136,0,0,0,0,0,0,15120,0,0,0,night_eligible_days,FALSE
+9912,14MLELGER,Ningaloo Reef,82833,2547,0,0,0,0,0,0,85380,0,0,0,night_eligible_days,TRUE
+10156,IMPERIEUSEOUTSL1,Imperieuse Reef,158978,2695,0,0,0,0,0,0,161673,0,0,0,night_eligible_days,TRUE
+10275,AHCHONGSL2,Ah Chong Is,13862,826,0,0,0,0,0,0,14688,0,0,0,night_eligible_days,FALSE
+10695,STEPHCHA1,Stephensons Channel,35479,289,0,0,0,0,0,0,35768,0,0,0,night_eligible_days,TRUE
+10775,LOWENDALSL1S,SE Lowendal,6033,671,0,0,0,0,0,0,6704,0,0,0,night_eligible_days,TRUE
+11916,WONNFL1,Wonnich Reef,18644,948,0,0,0,0,0,0,19592,0,0,0,night_eligible_days,TRUE
+11975,BUNDFL1,Bundegi,56428,3599,0,0,9,0,0,0,60036,0,0,0,night_eligible_days,TRUE
+11976,CORALFL1,Coral Bay,51668,6382,0,0,14,0,0,0,58064,0,0,0,night_eligible_days,TRUE
+11977,GNARFL1,Gnaraloo Bay,42901,1010,0,1,0,0,0,0,43912,1,0.00227728183640007,0.00227728183640007,night_eligible_days,TRUE
+11978,TANDFL1,Tandabiddi,35656,11218,0,0,14,0,0,0,46888,0,0,0,night_eligible_days,TRUE
+11979,NMUIRFL1,Nth Muiron,47826,2928,0,0,14,0,0,0,50768,0,0,0,night_eligible_days,TRUE
+12035,SCOTT_SS3,Scott Reef,112286,3284,0,0,0,0,0,0,115570,0,0,0,night_eligible_days,TRUE
+12055,BECHER,Becher Pt SZ,20294,821,0,381,0,0,0,0,21496,381,1.77242277633048,1.77242277633048,night_eligible_days,TRUE
+12057,PENGUIN,Penguin Is East,29780,535,0,905,0,0,0,0,31220,905,2.89878283151826,2.89878283151826,night_eligible_days,TRUE
+12155,SHARKFL1,Shark Bay,16479,2481,0,0,0,0,0,0,18960,0,0,0,night_eligible_days,TRUE
+12596,HAMPOOLFL1,Hamelin Pool,36322,287,0,943,0,0,0,0,37552,943,2.51118449083937,2.51118449083937,night_eligible_days,TRUE
+13275,SCOTTNR1,Scott Reef,34350,210,0,0,0,0,0,0,34560,0,0,0,night_eligible_days,TRUE
+13515,DENHAM1,Denham,21541,1270,0,49,0,0,0,0,22860,49,0.214348206474191,0.214348206474191,night_eligible_days,TRUE
+13516,REDCLIFFE1,Redcliffe Bay,17902,130,0,8,0,0,0,0,18040,8,0.0443458980044346,0.0443458980044346,night_eligible_days,TRUE
+14855,WINDERABANDI,Ningaloo Reef,46239,6607,0,50,0,0,0,0,52896,50,0.0945251058681186,0.0945251058681186,night_eligible_days,TRUE
+14856,TANTABIDDI_SL1,Ningaloo Reef,67070,4018,0,0,0,0,0,0,71088,0,0,0,night_eligible_days,TRUE
+14857,TANTABIDDI_3,Ningaloo Reef,98497,16609,0,0,0,0,0,0,115106,0,0,0,night_eligible_days,TRUE
+14858,BUNDEGI_BR,Ningaloo Reef,80818,18653,1,0,0,0,0,0,99472,1,0.00100530802637928,0,night_eligible_days,TRUE
+14859,CORALBAY_2,Ningaloo Reef,47864,5032,0,0,0,0,0,0,52896,0,0,0,night_eligible_days,TRUE
+14862,ELLES_MA,Ningaloo Reef,85107,16484,0,0,0,0,0,0,101591,0,0,0,night_eligible_days,TRUE
+14995,MERMAID_M12_BB,Mermaid Reef,290750,7393,0,0,0,0,0,0,298143,0,0,0,night_eligible_days,TRUE
+14996,MERMAID_M12_BT,Mermaid Reef,294882,3213,0,0,0,0,0,0,298095,0,0,0,night_eligible_days,TRUE
+14997,MERMAID_M11_BB,Mermaid Reef,33032,227,0,0,0,0,0,0,33259,0,0,0,night_eligible_days,TRUE
+14998,MERMAID_M11_BT,Mermaid Reef,205731,4264,0,0,0,0,0,0,209995,0,0,0,night_eligible_days,TRUE
+14999,MERMAID_RS1_1_6m,Mermaid Reef,241806,27313,0,0,0,0,0,0,269119,0,0,0,night_eligible_days,TRUE
+15000,MERMAID_RS1_1_3m,Mermaid Reef,68631,296,0,0,0,0,0,0,68927,0,0,0,night_eligible_days,TRUE
+15001,CLERKE_RS2_1_6m,Clerke Reef,79279,689,0,0,0,0,0,0,79968,0,0,0,night_eligible_days,TRUE
+15002,CLERKE_RS2_1_3m,Clerke Reef,193161,20871,0,0,0,0,0,0,214032,0,0,0,night_eligible_days,TRUE
+15003,IMPERIEUSE_RS3_1_3m,Imperieuse Reef,105635,20460,0,0,0,0,0,0,126095,0,0,0,night_eligible_days,TRUE
+15004,IMPERIEUSE_RS3_1_6m,Imperieuse Reef,144809,26551,0,0,0,0,0,0,171360,0,0,0,night_eligible_days,TRUE
+15005,CLERKE_C13_BT,Clerke Reef,203360,11536,0,0,0,0,0,0,214896,0,0,0,night_eligible_days,TRUE
+15006,CLERKE_C13_BB,Clerke Reef,327549,25647,0,0,0,0,0,0,353196,0,0,0,night_eligible_days,TRUE
+15007,CLERKE_C20_BT,Clerke Reef,178806,11370,0,0,0,0,0,0,190176,0,0,0,night_eligible_days,TRUE
+15015,IMPERIEUSE_I13_BT,Imperieuse Reef,169935,10065,0,0,0,0,0,0,180000,0,0,0,night_eligible_days,TRUE
+15016,CLERKE_RS2_S_3m,Clerke Reef,174357,27579,0,0,0,0,0,0,201936,0,0,0,night_eligible_days,TRUE
+15017,CLERKE_RS2_S_6m,Clerke Reef,154142,23938,0,0,0,0,0,0,178080,0,0,0,night_eligible_days,TRUE
+15018,MERMAID_RS1_S_3m,Mermaid Reef,25013,224,0,0,0,0,0,0,25237,0,0,0,night_eligible_days,FALSE
+15019,MERMAID_RS1_S_6m,Mermaid Reef,195717,19897,0,0,0,0,0,0,215614,0,0,0,night_eligible_days,TRUE
+15035,CLERKE_C20_BB,Clerke Reef,176857,13319,0,0,0,0,0,0,190176,0,0,0,night_eligible_days,TRUE
+15055,ASHMORE_A1_3m,Ashmore,79689,20871,0,0,0,0,0,0,100560,0,0,0,night_eligible_days,TRUE
+15056,ASHMORE_A1_6m,Ashmore,23024,640,0,0,0,0,0,0,23664,0,0,0,night_eligible_days,FALSE
+15057,ASHMORE_A5_6m,Ashmore,91600,6512,0,0,0,0,0,0,98112,0,0,0,night_eligible_days,FALSE
+15058,ASHMORE_A8_3m,Ashmore,7744,752,0,0,0,0,0,0,8496,0,0,0,night_eligible_days,FALSE
+15059,ASHMORE_A8_6m,Ashmore,22639,689,0,0,0,0,0,0,23328,0,0,0,night_eligible_days,FALSE
+15061,ASHMORE_A5_3m,Ashmore,74273,8767,0,0,0,0,0,0,83040,0,0,0,night_eligible_days,FALSE
+15075,SCOTT_NL_M23_BB,Scott Reef,69120,1392,0,0,0,0,0,0,70512,0,0,0,night_eligible_days,TRUE
+15077,SCOTT_SRLGB,Scott Reef,85774,3432,0,0,0,0,0,0,89206,0,0,0,night_eligible_days,FALSE
+15115,Ngamagoon,Dampier Peninsula,114400,8071,25,0,0,0,0,0,122496,25,0.0204088296760711,0,night_eligible_days,TRUE
+15116,Ngayini,Dampier Peninsula,19705,119,0,0,0,0,0,0,19824,0,0,0,night_eligible_days,TRUE
+15117,Jorrol_2019,Dampier Peninsula,80560,518,10,0,0,0,0,0,81088,10,0.0123322809786898,0,night_eligible_days,TRUE
+15375,Jorrol,Dampier Peninsula,33364,236,0,0,0,0,0,0,33600,0,0,0,night_eligible_days,TRUE
+15376,Borrogoron,Dampier Peninsula,75053,2886,13,0,0,0,0,0,77952,13,0.0166769293924466,0,night_eligible_days,TRUE
+15576,Burnside Island,Exmouth Gulf,14752,1567,0,1,0,0,0,0,16320,1,0.00612745098039216,0.00612745098039216,night_eligible_days,FALSE
+15577,Somerville Island,Exmouth Gulf,16811,469,0,0,0,0,0,0,17280,0,0,0,night_eligible_days,FALSE
+15616,ASHMORE_A4_6m,Ashmore,22784,203,0,0,0,0,0,0,22987,0,0,0,night_eligible_days,FALSE
+15617,ASHMORE_A7b_3m,Ashmore,80328,2232,0,0,0,0,0,0,82560,0,0,0,night_eligible_days,FALSE
+15618,MERMAID_RL1_N,Mermaid Reef,17001,615,0,0,0,0,0,0,17616,0,0,0,night_eligible_days,TRUE
+15619,MERMAID_RL1_S_BT,Mermaid Reef,8949,123,0,0,0,0,0,0,9072,0,0,0,night_eligible_days,FALSE
+15620,MERMAID_RL1_S_BB,Mermaid Reef,8951,121,0,0,0,0,0,0,9072,0,0,0,night_eligible_days,FALSE
+15736,Jigoorloon,Dampier Peninsula,18684,660,0,0,0,0,0,0,19344,0,0,0,night_eligible_days,TRUE

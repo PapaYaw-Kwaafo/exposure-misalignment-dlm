@@ -1,0 +1,10 @@
+item,contrast,diff,cluster_ci
+cum_mean,coraltemp - oisst,"0.118 [0.099, 0.137]","[0.079, 0.136]"
+cum_mean,mur - oisst,"0.069 [0.033, 0.102]","[-0.015, 0.106]"
+cum_mean,mur - coraltemp,"-0.049 [-0.080, -0.017]","[-0.117, -0.009]"
+d_lag0_peak3,coraltemp - oisst,"-0.047 [-0.066, -0.027]","[-0.071, -0.027]"
+d_lag0_peak3,mur - oisst,"-0.023 [-0.042, -0.005]","[-0.046, 0.021]"
+d_lag0_peak3,mur - coraltemp,"0.024 [0.008, 0.042]","[0.001, 0.073]"
+d_lag1_decay,coraltemp - oisst,"0.096 [0.087, 0.105]","[0.088, 0.113]"
+d_lag1_decay,mur - oisst,"0.024 [0.016, 0.032]","[0.002, 0.035]"
+d_lag1_decay,mur - coraltemp,"-0.072 [-0.081, -0.062]","[-0.105, -0.056]"

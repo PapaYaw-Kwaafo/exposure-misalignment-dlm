@@ -1,0 +1,290 @@
+WA deployments: 527 
+Eligible logger-side deployment days: 116301  deployments ever eligible: 400 
+Note: a day on which every night record was excluded has no accepted night mean and so
+ cannot appear here; such days are counted under 'deployments ever eligible'.
+
+Columns in the AIMS data file:
+ [1] "deployment_id"                    "site"                            
+ [3] "site_id"                          "subsite"                         
+ [5] "subsite_id"                       "from_date"                       
+ [7] "thru_date"                        "depth"                           
+ [9] "parameter"                        "instrument_type"                 
+[11] "serial_num"                       "lat"                             
+[13] "lon"                              "gbrmpa_reef_id"                  
+[15] "metadata_uuid"                    "sites_with_climatology_available"
+[17] "time"                             "cal_val"                         
+[19] "qc_val"                           "qc_flag"                         
+Value column used for the temperature classes: cal_val (calibrated value; qc_val may be blank for rejected rows) 
+
+First parsed rows (check the time stamps and identifiers):
+   deployment_id                   time                  tt qc_flag     val
+          <char>                 <char>              <POSc>   <int>   <num>
+1:        490399 2019-08-01 09:40:00+00 2019-08-01 09:40:00       1 22.5418
+2:        490399 2019-08-01 09:50:00+00 2019-08-01 09:50:00       1 22.5718
+3:        490399 2019-08-01 10:00:00+00 2019-08-01 10:00:00       1 22.5917
+4:        490399 2019-08-01 10:10:00+00 2019-08-01 10:10:00       1 22.5718
+5:        490399 2019-08-01 10:20:00+00 2019-08-01 10:20:00       1 22.6117
+Unparsed time stamps in first chunk: 0 of 380448 
+read 2M lines, elapsed 0.4 min
+read 4M lines, elapsed 0.7 min
+read 6M lines, elapsed 0.9 min
+read 8M lines, elapsed 1.4 min
+read 10M lines, elapsed 2.1 min
+read 12M lines, elapsed 2.7 min
+read 14M lines, elapsed 3.2 min
+read 16M lines, elapsed 3.5 min
+read 18M lines, elapsed 3.7 min
+read 20M lines, elapsed 4.0 min
+read 22M lines, elapsed 4.5 min
+read 24M lines, elapsed 4.7 min
+read 26M lines, elapsed 5.0 min
+read 28M lines, elapsed 5.2 min
+read 30M lines, elapsed 5.4 min
+read 32M lines, elapsed 5.6 min
+read 34M lines, elapsed 5.9 min
+read 36M lines, elapsed 6.2 min
+read 38M lines, elapsed 6.5 min
+read 40M lines, elapsed 6.7 min
+read 42M lines, elapsed 7.0 min
+read 44M lines, elapsed 7.3 min
+read 46M lines, elapsed 7.4 min
+read 48M lines, elapsed 7.7 min
+read 50M lines, elapsed 7.9 min
+read 52M lines, elapsed 8.2 min
+read 54M lines, elapsed 8.6 min
+read 56M lines, elapsed 8.8 min
+read 58M lines, elapsed 9.1 min
+read 60M lines, elapsed 9.4 min
+read 62M lines, elapsed 9.6 min
+read 64M lines, elapsed 9.9 min
+read 66M lines, elapsed 10.2 min
+read 68M lines, elapsed 10.4 min
+read 70M lines, elapsed 10.6 min
+read 72M lines, elapsed 10.9 min
+read 74M lines, elapsed 11.2 min
+read 76M lines, elapsed 11.6 min
+read 78M lines, elapsed 11.9 min
+read 80M lines, elapsed 12.3 min
+read 82M lines, elapsed 12.6 min
+read 84M lines, elapsed 12.9 min
+read 86M lines, elapsed 13.1 min
+read 88M lines, elapsed 13.4 min
+read 90M lines, elapsed 13.7 min
+read 92M lines, elapsed 13.9 min
+read 94M lines, elapsed 14.1 min
+read 96M lines, elapsed 14.6 min
+read 98M lines, elapsed 14.9 min
+read 100M lines, elapsed 15.1 min
+read 102M lines, elapsed 15.4 min
+read 104M lines, elapsed 15.6 min
+read 106M lines, elapsed 15.9 min
+read 108M lines, elapsed 16.2 min
+read 110M lines, elapsed 16.4 min
+read 112M lines, elapsed 16.7 min
+read 114M lines, elapsed 17.0 min
+read 116M lines, elapsed 17.2 min
+read 118M lines, elapsed 17.4 min
+read 120M lines, elapsed 17.7 min
+read 122M lines, elapsed 17.9 min
+read 124M lines, elapsed 18.1 min
+read 126M lines, elapsed 18.4 min
+read 128M lines, elapsed 18.6 min
+read 130M lines, elapsed 18.9 min
+read 132M lines, elapsed 19.2 min
+read 134M lines, elapsed 19.4 min
+read 136M lines, elapsed 19.8 min
+read 138M lines, elapsed 20.1 min
+read 140M lines, elapsed 20.4 min
+read 142M lines, elapsed 20.7 min
+read 144M lines, elapsed 21.0 min
+read 146M lines, elapsed 21.3 min
+read 148M lines, elapsed 21.6 min
+read 150M lines, elapsed 21.8 min
+read 152M lines, elapsed 22.2 min
+read 154M lines, elapsed 22.5 min
+read 156M lines, elapsed 22.8 min
+read 158M lines, elapsed 23.0 min
+read 160M lines, elapsed 23.3 min
+read 162M lines, elapsed 23.6 min
+read 164M lines, elapsed 23.9 min
+read 166M lines, elapsed 24.2 min
+read 168M lines, elapsed 24.5 min
+read 170M lines, elapsed 24.8 min
+read 172M lines, elapsed 25.0 min
+read 174M lines, elapsed 25.3 min
+read 176M lines, elapsed 25.6 min
+read 178M lines, elapsed 25.8 min
+read 180M lines, elapsed 26.0 min
+read 182M lines, elapsed 26.3 min
+read 184M lines, elapsed 26.6 min
+read 186M lines, elapsed 26.8 min
+read 188M lines, elapsed 27.2 min
+read 190M lines, elapsed 27.4 min
+read 192M lines, elapsed 27.6 min
+read 194M lines, elapsed 27.9 min
+read 196M lines, elapsed 28.1 min
+read 198M lines, elapsed 28.4 min
+read 200M lines, elapsed 28.7 min
+read 202M lines, elapsed 29.0 min
+read 204M lines, elapsed 29.3 min
+read 206M lines, elapsed 29.6 min
+read 208M lines, elapsed 29.8 min
+read 210M lines, elapsed 30.0 min
+read 212M lines, elapsed 30.2 min
+read 214M lines, elapsed 30.4 min
+read 216M lines, elapsed 30.7 min
+read 218M lines, elapsed 31.0 min
+read 220M lines, elapsed 31.2 min
+read 222M lines, elapsed 31.5 min
+read 222M lines, elapsed 31.5 min
+
+Columns in site_clusters.csv:
+[1] "subsite_id" "lat"        "lon"        "cluster"   
+
+---- all_hours_all_deployments (all WA subsites) ----
+Subsites: 126  records: 25280270  flag 4: 112222 (0.444%)  flag 4 below 16 C: 111003 (0.439%)
+Subsites with more than 1% of records flagged 4 below 16 C: 13 
+         subsite            site n_total pct_flag4 pct_below_16C
+          <char>          <char>   <num>     <num>         <num>
+ 1:    GEOBAYFL1   Geographe Bay   27888    38.371        38.371
+ 2:    SCOTT_SS3      Scott Reef  391241    11.385        11.385
+ 3:      PENGUIN Penguin Is East  116732    10.142        10.142
+ 4:   HAMPOOLFL1    Hamelin Pool  164170     8.681         8.681
+ 5:     BURNSFL1      Burns Rock   52896     8.596         8.596
+ 6:       BECHER    Becher Pt SZ   84096     7.719         7.719
+ 7: FLINDERSBAY1    Flinders Bay   75680     5.276         5.276
+ 8:   NAMBUNGFL1     Nambung Bay  111951     3.615         3.615
+ 9:         BIRD     Bird Island   80880     3.472         3.472
+10:     CENTAUR1    Centaur Reef   65316     3.469         3.469
+
+---- all_hours_all_deployments (77 analysis subsites) ----
+Subsites: 77  records: 21983257  flag 4: 80179 (0.365%)  flag 4 below 16 C: 78987 (0.359%)
+Subsites with more than 1% of records flagged 4 below 16 C: 5 
+          subsite            site n_total pct_flag4 pct_below_16C
+           <char>          <char>   <num>     <num>         <num>
+ 1:     SCOTT_SS3      Scott Reef  391241    11.385        11.385
+ 2:       PENGUIN Penguin Is East  116732    10.142        10.142
+ 3:    HAMPOOLFL1    Hamelin Pool  164170     8.681         8.681
+ 4:        BECHER    Becher Pt SZ   84096     7.719         7.719
+ 5:       DENHAM1          Denham   69744     1.670         1.670
+ 6:  WINDERABANDI   Ningaloo Reef  159120     0.366         0.355
+ 7:    REDCLIFFE1   Redcliffe Bay   54432     0.224         0.224
+ 8:       GNARFL1    Gnaraloo Bay  145392     0.029         0.007
+ 9: MERMAIDLAGSL1    Mermaid Reef  520988     0.000         0.000
+10: MERMAIDOUTSL1    Mermaid Reef  380973     0.003         0.000
+
+---- night_all_deployments (all WA subsites) ----
+Subsites: 126  records: 8426931  flag 4: 38485 (0.457%)  flag 4 below 16 C: 38432 (0.456%)
+Subsites with more than 1% of records flagged 4 below 16 C: 13 
+         subsite            site n_total pct_flag4 pct_below_16C
+          <char>          <char>   <num>     <num>         <num>
+ 1:    GEOBAYFL1   Geographe Bay    9296    40.501        40.501
+ 2:    SCOTT_SS3      Scott Reef  130414    11.382        11.382
+ 3:      PENGUIN Penguin Is East   38916    10.443        10.443
+ 4:   HAMPOOLFL1    Hamelin Pool   54721     9.192         9.192
+ 5:     BURNSFL1      Burns Rock   17632     9.148         9.148
+ 6:       BECHER    Becher Pt SZ   28032     7.641         7.641
+ 7: FLINDERSBAY1    Flinders Bay   25240     7.389         7.389
+ 8:   NAMBUNGFL1     Nambung Bay   37316     3.730         3.730
+ 9:     CENTAUR1    Centaur Reef   21764     3.621         3.621
+10:         BIRD     Bird Island   26960     3.301         3.301
+
+---- night_all_deployments (77 analysis subsites) ----
+Subsites: 77  records: 7327992  flag 4: 26769 (0.365%)  flag 4 below 16 C: 26716 (0.365%)
+Subsites with more than 1% of records flagged 4 below 16 C: 5 
+          subsite            site n_total pct_flag4 pct_below_16C
+           <char>          <char>   <num>     <num>         <num>
+ 1:     SCOTT_SS3      Scott Reef  130414    11.382        11.382
+ 2:       PENGUIN Penguin Is East   38916    10.443        10.443
+ 3:    HAMPOOLFL1    Hamelin Pool   54721     9.192         9.192
+ 4:        BECHER    Becher Pt SZ   28032     7.641         7.641
+ 5:       DENHAM1          Denham   23248     1.725         1.725
+ 6:  WINDERABANDI   Ningaloo Reef   53040     0.366         0.366
+ 7:    REDCLIFFE1   Redcliffe Bay   18144     0.220         0.220
+ 8:       GNARFL1    Gnaraloo Bay   48464     0.002         0.002
+ 9: MERMAIDLAGSL1    Mermaid Reef  173705     0.000         0.000
+10: MERMAIDOUTSL1    Mermaid Reef  127033     0.003         0.000
+
+---- night_ever_eligible_deps (all WA subsites) ----
+Subsites: 100  records: 7786399  flag 4: 23978 (0.308%)  flag 4 below 16 C: 23925 (0.307%)
+Subsites with more than 1% of records flagged 4 below 16 C: 5 
+            subsite            site n_total pct_flag4 pct_below_16C
+             <char>          <char>   <num>     <num>         <num>
+ 1:       SCOTT_SS3      Scott Reef  130414    11.382        11.382
+ 2:      HAMPOOLFL1    Hamelin Pool   54721     9.192         9.192
+ 3:         PENGUIN Penguin Is East   32900     7.711         7.711
+ 4:          BECHER    Becher Pt SZ   22016     3.983         3.983
+ 5:         DENHAM1          Denham   23248     1.725         1.725
+ 6:    WINDERABANDI   Ningaloo Reef   53040     0.366         0.366
+ 7:      REDCLIFFE1   Redcliffe Bay   18144     0.220         0.220
+ 8: Burnside Island    Exmouth Gulf   16320     0.006         0.006
+ 9:         GNARFL1    Gnaraloo Bay   43984     0.002         0.002
+10:   MERMAIDLAGSL1    Mermaid Reef  157001     0.000         0.000
+
+---- night_ever_eligible_deps (77 analysis subsites) ----
+Subsites: 77  records: 7173656  flag 4: 23977 (0.334%)  flag 4 below 16 C: 23924 (0.333%)
+Subsites with more than 1% of records flagged 4 below 16 C: 5 
+          subsite            site n_total pct_flag4 pct_below_16C
+           <char>          <char>   <num>     <num>         <num>
+ 1:     SCOTT_SS3      Scott Reef  130414    11.382        11.382
+ 2:    HAMPOOLFL1    Hamelin Pool   54721     9.192         9.192
+ 3:       PENGUIN Penguin Is East   32900     7.711         7.711
+ 4:        BECHER    Becher Pt SZ   22016     3.983         3.983
+ 5:       DENHAM1          Denham   23248     1.725         1.725
+ 6:  WINDERABANDI   Ningaloo Reef   53040     0.366         0.366
+ 7:    REDCLIFFE1   Redcliffe Bay   18144     0.220         0.220
+ 8:       GNARFL1    Gnaraloo Bay   43984     0.002         0.002
+ 9: MERMAIDLAGSL1    Mermaid Reef  157001     0.000         0.000
+10: MERMAIDOUTSL1    Mermaid Reef  110233     0.004         0.000
+
+---- night_eligible_days (all WA subsites) ----
+Subsites: 100  records: 7747542  flag 4: 2391 (0.031%)  flag 4 below 16 C: 2338 (0.030%)
+Subsites with more than 1% of records flagged 4 below 16 C: 3 
+            subsite            site n_total pct_flag4 pct_below_16C
+             <char>          <char>   <num>     <num>         <num>
+ 1:         PENGUIN Penguin Is East   31220     2.899         2.899
+ 2:      HAMPOOLFL1    Hamelin Pool   37552     2.511         2.511
+ 3:          BECHER    Becher Pt SZ   21496     1.772         1.772
+ 4:         DENHAM1          Denham   22860     0.214         0.214
+ 5:    WINDERABANDI   Ningaloo Reef   52896     0.095         0.095
+ 6:      REDCLIFFE1   Redcliffe Bay   18040     0.044         0.044
+ 7: Burnside Island    Exmouth Gulf   16320     0.006         0.006
+ 8:         GNARFL1    Gnaraloo Bay   43912     0.002         0.002
+ 9:   MERMAIDLAGSL1    Mermaid Reef  157001     0.000         0.000
+10:   MERMAIDOUTSL1    Mermaid Reef  110233     0.004         0.000
+
+---- night_eligible_days (77 analysis subsites) ----
+Subsites: 77  records: 7134799  flag 4: 2390 (0.033%)  flag 4 below 16 C: 2337 (0.033%)
+Subsites with more than 1% of records flagged 4 below 16 C: 3 
+          subsite            site n_total pct_flag4 pct_below_16C
+           <char>          <char>   <num>     <num>         <num>
+ 1:       PENGUIN Penguin Is East   31220     2.899         2.899
+ 2:    HAMPOOLFL1    Hamelin Pool   37552     2.511         2.511
+ 3:        BECHER    Becher Pt SZ   21496     1.772         1.772
+ 4:       DENHAM1          Denham   22860     0.214         0.214
+ 5:  WINDERABANDI   Ningaloo Reef   52896     0.095         0.095
+ 6:    REDCLIFFE1   Redcliffe Bay   18040     0.044         0.044
+ 7:       GNARFL1    Gnaraloo Bay   43912     0.002         0.002
+ 8: MERMAIDLAGSL1    Mermaid Reef  157001     0.000         0.000
+ 9: MERMAIDOUTSL1    Mermaid Reef  110233     0.004         0.000
+10:  CLERKELAGSL1     Clerke Reef  243387     0.000         0.000
+
+Share of night records flagged 4 below 16 C, by WA local month (all subsites; denominator = all night records):
+    month n_total below_16C pct_below_16C
+    <int>   <num>     <int>         <num>
+ 1:     1  681685      1488         0.218
+ 2:     2  613843      1392         0.227
+ 3:     3  667163      1488         0.223
+ 4:     4  664705      1200         0.181
+ 5:     5  723314       108         0.015
+ 6:     6  697361      3869         0.555
+ 7:     7  725236     12779         1.762
+ 8:     8  735968      6168         0.838
+ 9:     9  713158      4964         0.696
+10:    10  788068      2048         0.260
+11:    11  710457      1440         0.203
+12:    12  705973      1488         0.211
+
+Temperature classes are classifications by value, not confirmed reasons for rejection.
+Eligible deployment days are identified on the logger side, before pairing with the products;
+ they are not necessarily days that entered the final analysis.

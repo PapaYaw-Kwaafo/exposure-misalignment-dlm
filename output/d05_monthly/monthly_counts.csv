@@ -1,0 +1,5 @@
+variant,months,subsites,months_per_site_median,months_per_site_min,months_per_site_max,days_per_month_median
+days20,3003,77,36,8,144,31
+days15,3045,77,36,8,146,31
+days25,2940,77,32,8,144,31
+days20_resid,3003,77,36,8,144,31
