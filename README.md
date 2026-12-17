@@ -1,6 +1,6 @@
 # Distributed lag distortion under spatiotemporal exposure misalignment
 
-Code and selected frozen output tables for the manuscript *Distributed lag distortion under spatiotemporal exposure misalignment: a finite window decomposition with application to satellite sea surface temperature* (Yaw Kwaafo Awuah-Mensah, Edith Cowan University; manuscript under preparation).
+Code and selected output tables for the manuscript *Distributed lag distortion under spatiotemporal exposure misalignment: a finite window decomposition with application to satellite sea surface temperature* (Yaw Kwaafo Awuah-Mensah, Edith Cowan University; manuscript under preparation).
 
 The manuscript studies what happens to an estimated distributed lag curve when a gridded product replaces the exposure measured where the response occurs. It characterises the lag distortion operator under spatial and temporal exposure misalignment, separates the distortion in a finite window into interior redistribution and boundary folding, estimates both from 77 reef subsites in Western Australia where in situ loggers are paired with three satellite sea surface temperature products (NOAA OISST, NOAA Coral Reef Watch CoralTemp and NASA MUR), and examines which distortions persist under spline lag models in semisynthetic experiments.
 
@@ -21,7 +21,7 @@ The manuscript studies what happens to an estimated distributed lag curve when a
 | `d17` | Figures 1 to 5 and Supplementary Figures S1 to S3, as in the manuscript |
 | `pop_bias_operator_v1`, `v2A_column_sums_check`, `v2A2_full_operator_check`, `v2B_spatial_support_check`, `v2C_temporal_smoothing_check` | Numerical checks of the theoretical results (Supplement S1 to S3) |
 
-`output/` holds only the frozen tables that support the manuscript figures and results, the manuscript figures (`output/figures_submission/`), plus a few small diagnostic tables and figures cited in the supplement. Where available, the included `sessionInfo.txt` files record the package versions used when the results were produced. Everything else in `output/`, and the folders `raw/` and `processed/`, are created when the scripts run.
+`output/` holds only the tables that support the manuscript figures and results, the manuscript figures (`output/figures_submission/`), plus a few small diagnostic tables and figures cited in the supplement. Where available, the included `sessionInfo.txt` files record the package versions used when the results were produced. Everything else in `output/`, and the folders `raw/` and `processed/`, are created when the scripts run.
 
 ## Setting up
 
@@ -38,7 +38,7 @@ Either start R in the repository root, or set the variables in your user `.Renvi
 
 ## Reproduction levels
 
-**Level 1, figures from frozen outputs.** Run `code/d17_submission_figures.R`. It redraws Figures 1 to 5 and Supplementary Figures S1 to S3 from the committed tables into `output/figures_submission/` and prints the plotted values for comparison with Table 2, Section 5.2 and Tables S7.5 and S8.2. `code/d15_centrosymmetry_check.R` reproduces the symmetry check of Supplement S5 from the committed pooled operator. No data are downloaded. Rendering can differ slightly between machines; the plotted values do not.
+**Level 1, figures from outputs.** Run `code/d17_submission_figures.R`. It redraws Figures 1 to 5 and Supplementary Figures S1 to S3 from the committed tables into `output/figures_submission/` and prints the plotted values for comparison with Table 2, Section 5.2 and Tables S7.5 and S8.2. `code/d15_centrosymmetry_check.R` reproduces the symmetry check of Supplement S5 from the committed pooled operator. No data are downloaded. Rendering can differ slightly between machines; the plotted values do not.
 
 **Level 2, theory checks.** Run `pop_bias_operator_v1.R` first, then `v2A_column_sums_check.R` (which reads its output), `v2A2_full_operator_check.R`, `v2B_spatial_support_check.R` and `v2C_temporal_smoothing_check.R`. These are fully synthetic and need no data.
 
@@ -49,7 +49,7 @@ Either start R in the repository root, or set the variables in your user `.Renvi
 3. a free NASA Earthdata login for MUR: create a token at https://urs.earthdata.nasa.gov and save it as `earthdata_token.txt` in the repository root (the file is ignored by git and must never be committed);
 4. **the OISST archive**, built in `EXPOSURE_OISST_DIR` by `d00a_download_oisst.R` (run `run_oisst()`) and then `d00b_patch_oisst_ncei.R` (run `patch_years()`, then `grid_check()` and `na_day_report()`). `patch_years()` continues past failed daily downloads, which leave days filled entirely with NA, so `na_day_report()` must return "No all-NA days"; any days it lists must be repaired with `topup_years()` and `na_day_report()` run again until it does. Because `d00a` accepts a yearly file with up to five missing days, the archive must then pass a final check: source `d00a_download_oisst.R` again and run `check_complete()`, which runs `verify_all()` and `gap_report()`. Proceed to `d01` only when it reports all 44 years complete with no missing day. It holds one NetCDF file per year, `oisst_YYYY.nc` (1982 to 2025), variable `sst` (dimensions longitude, latitude, a single `zlev`, time), on the native 0.25° grid cropped to 108.125° to 130.625° E and 36.375° to 9.875° S. The archive used here was built on 4 and 5 August 2026 from NOAA OISST v2.1 final (AVHRR-only, product version v02r01; doi:10.25921/RE9P-PT57). The years 1982 to 1991 and 1999 to 2020 were downloaded as cropped subsets from the NOAA CoastWatch ERDDAP dataset `ncdcOisst21Agg`. The years 1992 to 1998 and 2021 to 2025 were rebuilt from the NOAA NCEI daily files (`oisst-avhrr-v02r01.YYYYMMDD.nc`) on the same grid, to address incomplete ERDDAP coverage encountered during archive construction. Every year is complete, with no missing or duplicate days. The two routes share the product version and grid; their numerical equivalence has not been tested. A rebuild today may differ if NOAA has since changed what either service provides.
 
-Results from a full rerun can differ slightly from the frozen tables if a provider has reprocessed a product since the access dates given in the manuscript's data references.
+Results from a full rerun can differ slightly from the tables if a provider has reprocessed a product since the access dates given in the manuscript's data references.
 
 ## Data
 
