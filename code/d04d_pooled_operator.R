@@ -1,6 +1,6 @@
 ## =====================================================================
 ## d04d_pooled_operator.R
-## Project 1, empirical stage, step 4d.
+## Empirical stage, step 4d.
 ## Pooled empirical lag operator per product:
 ##     B_pool = (sum_s w_s Sigma_W,s)^{-1} (sum_s w_s Sigma_WX,s),   L = 42,
 ## with each lag covariance pooled across subsites, weighted by its number of
@@ -20,7 +20,7 @@
 ## Inputs:  output/d04_error/paired_primary.csv (d04)
 ##          processed/aims_wa_daily.csv (subsite coordinates, d02)
 ##          output/d04b_operator/curve_metrics.csv (d04b, self-check)
-## Outputs: output/d04d_pooled/ (see notes/d04d_pooled_operator_notes.md)
+## Outputs: output/d04d_pooled/
 ## =====================================================================
 
 ## ---- 0. Configuration ----------------------------------------------------

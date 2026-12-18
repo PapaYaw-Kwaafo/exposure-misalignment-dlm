@@ -1,6 +1,6 @@
 ## =====================================================================
 ## d00a_download_oisst.R
-## Project 1, step 0a: build the local NOAA OISST v2.1 archive used by d01 and d03.
+## Step 0a: build the local NOAA OISST v2.1 archive used by d01 and d03.
 ## Run order for Level 3: d00a_download_oisst.R -> d00b_patch_oisst_ncei.R -> d01 -> ...
 ##
 ## Adapted for release from download_oisst.R (PhD project, August 2026), which built

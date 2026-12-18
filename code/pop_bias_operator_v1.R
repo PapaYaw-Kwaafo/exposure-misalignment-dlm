@@ -1,6 +1,6 @@
 ## =====================================================================
 ## pop_bias_operator_v1.R
-## Project 1: Exposure misalignment and lag distortion
+## Exposure misalignment and lag distortion
 ##
 ## Population level bias operator for linear distributed lag models
 ## under classical, Berkson and mixed exposure error with AR(1)

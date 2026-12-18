@@ -1,12 +1,12 @@
 ## =====================================================================
 ## v2A_column_sums_check.R
-## Project 1, version 2 Stage A.
+## Version 2 Stage A.
 ## Verifies the closed form for the column sums of the bias operator
 ##   s = t(B) %*% 1 = Sigma_Z Sigma_W^{-1} 1
 ##   s_j = r0 + D_L (theta^j + theta^(L - j)),  j = 0..L
 ## for AR(1) exposure and AR(1) classical error, against direct solves,
 ## and checks predicted cumulative ratios against v1 lag_metrics.csv.
-## Derivation: notes/v2A_column_sums_derivation.md
+## Derivation: Supplement S1.
 ## =====================================================================
 
 ## ---- 0. Configuration ----------------------------------------------------

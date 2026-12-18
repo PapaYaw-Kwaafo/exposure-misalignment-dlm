@@ -1,6 +1,6 @@
 ## =====================================================================
 ## d04b_empirical_operator.R
-## Project 1, empirical stage, step 4b.
+## Empirical stage, step 4b.
 ## Empirical distributed lag bias operator, estimated directly from the data
 ## without the classical/Berkson decomposition:
 ##     B_L = Sigma_W^{-1} Sigma_WX,   L = 42,
@@ -16,7 +16,7 @@
 ## computed exactly as in d04 (harmonics fitted on each full series).
 ## Inputs:  processed/products_wa_daily.csv (d03, d03c)
 ##          output/d04_error/paired_primary.csv (d04, primary specification)
-## Outputs: output/d04b_operator/ (see notes/d04b_empirical_operator_notes.md)
+## Outputs: output/d04b_operator/
 ## =====================================================================
 
 ## ---- 0. Configuration ----------------------------------------------------

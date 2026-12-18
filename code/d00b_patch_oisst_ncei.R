@@ -1,6 +1,6 @@
 ## =====================================================================
 ## d00b_patch_oisst_ncei.R
-## Project 1, step 0b: rebuild the OISST years that the ERDDAP aggregate serves
+## Step 0b: rebuild the OISST years that the ERDDAP aggregate serves
 ## incompletely, from NOAA NCEI's daily file archive.
 ## Run order for Level 3: d00a_download_oisst.R -> d00b_patch_oisst_ncei.R -> d01 -> ...
 ##

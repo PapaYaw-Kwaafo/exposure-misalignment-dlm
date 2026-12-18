@@ -1,6 +1,6 @@
 ## =====================================================================
 ## d06_semisynthetic.R
-## Project 1, step 6: semi-synthetic simulation (design: notes/d06_simulation_design.md).
+## Step 6: semi-synthetic simulation (design: Supplement S7).
 ## The real exposure series are held fixed. A response is generated from the
 ## LOGGER (assumption C0),
 ##     Y_{s,t} = sum_{j=0..L} beta_j X_{s,t-j} + eps_{s,t},  eps iid N(0, sigma^2),

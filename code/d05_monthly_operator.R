@@ -1,6 +1,6 @@
 ## =====================================================================
 ## d05_monthly_operator.R
-## Project 1, empirical stage, step 5: monthly aggregation (secondary analysis).
+## Empirical stage, step 5: monthly aggregation (secondary analysis).
 ## Question: when daily exposures are averaged to calendar months, how does the
 ## pooled lag operator B_M = Sigma_{W,M}^{-1} Sigma_{WX,M} change, for monthly lags
 ## 0..L (L = 12 primary, L = 6 pre-specified fallback)?
@@ -28,7 +28,7 @@
 ## Inputs:  output/d04_error/paired_primary.csv (d04)
 ##          output/d04d_pooled/site_clusters.csv (d04d clusters, reused unchanged)
 ##          output/d04d_pooled/pooled_metrics.csv (daily benchmark, for comparison)
-## Outputs: output/d05_monthly/ (see notes/d05_monthly_operator_notes.md)
+## Outputs: output/d05_monthly/
 ## =====================================================================
 
 ## ---- 0. Configuration ----------------------------------------------------

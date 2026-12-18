@@ -1,6 +1,6 @@
 ## =====================================================================
 ## d03d_mur_fill_gaps.R
-## Project 1, empirical stage, step 3d.
+## Empirical stage, step 3d.
 ## Re-requests the MUR days recorded as missing in the _done markers (step 3c).
 ## For each missing date it first asks NASA CMR whether the MUR granule exists:
 ##   granule exists  -> the gap was a processing failure; re-request that one
@@ -14,7 +14,6 @@
 ##          earthdata_token.txt
 ## Outputs: new .nc4 files in raw/mur/<cluster>/<year>/, updated _done markers,
 ##          output/d03d_mur_gaps/d03d_log.txt, output/d03d_mur_gaps/gap_report.csv
-## Notes: notes/d00_data_plan.md
 ## =====================================================================
 
 ## ---- 0. Configuration ----------------------------------------------------

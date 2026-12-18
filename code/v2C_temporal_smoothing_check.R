@@ -1,7 +1,7 @@
 ## =====================================================================
 ## v2C_temporal_smoothing_check.R
-## Project 1, theory, Stage C: temporal smoothing and lag redistribution.
-## Numerical verification of notes/v2C_temporal_smoothing.md under analytically
+## Theory, Stage C: temporal smoothing and lag redistribution.
+## Numerical verification of Supplement S3 under analytically
 ## specified covariance models (no data are used):
 ##   1. interior Wiener filter g: total, mean and second cumulant (Result C2)
 ##   2. finite-window identity: B_L beta = interior + folding terms (Result C3)

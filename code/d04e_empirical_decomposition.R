@@ -1,7 +1,7 @@
 ## =====================================================================
 ## d04e_empirical_decomposition.R
-## Project 1, empirical stage, step 4e.
-## Applies the Stage C window identity (Result C3, notes/v2C_temporal_smoothing.md)
+## Empirical stage, step 4e.
+## Applies the Stage C window identity (Proposition 5(a) of the manuscript)
 ## to the pooled covariances of step 4d, without fitting any smoothing kernel:
 ##     B_L beta = (g * beta)_{0..L} + A- (g * beta)_{<0} + A+ (g * beta)_{>L}
 ## where g is the interior (two-sided) filter of X on W. g is not identified by
@@ -26,7 +26,7 @@
 ## Inputs:  output/d04_error/paired_primary.csv (d04)
 ##          processed/aims_wa_daily.csv (subsite coordinates, d02)
 ##          output/d04d_pooled/B_pooled_long.csv (d04d, check 1)
-## Outputs: output/d04e_decomposition/ (see notes/d04e_empirical_decomposition_notes.md)
+## Outputs: output/d04e_decomposition/
 ## =====================================================================
 
 ## ---- 0. Configuration ----------------------------------------------------

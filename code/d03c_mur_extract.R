@@ -1,6 +1,6 @@
 ## =====================================================================
 ## d03c_mur_extract.R
-## Project 1, empirical stage, step 3c.
+## Empirical stage, step 3c.
 ## Production extraction of JPL MUR v4.1 (0.01 deg) through NASA Harmony,
 ## validated in d03b. Two stages, controlled by SELECT_ONLY:
 ##   SELECT_ONLY = TRUE : choose site-years from QC-accepted logger nights (d02),
@@ -16,7 +16,6 @@
 ## Outputs: processed/mur_selection.csv, processed/mur_request_plan.csv,
 ##          raw/mur/<cluster>/<year>/*.nc4, mur rows added to the processed
 ##          tables (previous versions backed up), output/d03c_mur/d03c_log.txt
-## Notes: notes/d00_data_plan.md
 ## =====================================================================
 
 ## ---- 0. Configuration ----------------------------------------------------

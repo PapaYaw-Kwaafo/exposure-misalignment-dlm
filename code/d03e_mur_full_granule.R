@@ -1,6 +1,6 @@
 ## =====================================================================
 ## d03e_mur_full_granule.R
-## Project 1, empirical stage, step 3e.
+## Empirical stage, step 3e.
 ## Completes the MUR record for the days NASA Harmony cannot subset (HTTP 500 in
 ## d03c and d03d). Instead of Harmony it downloads the full global MUR file for
 ## each still-missing date from the PO.DAAC archive and cuts out each cluster's
@@ -14,7 +14,6 @@
 ## Outputs: raw/mur_full/<global file>.nc (kept unless KEEP_FULL = FALSE),
 ##          new subset files in raw/mur/<cluster>/<year>/, updated _done markers,
 ##          output/d03e_mur_full/d03e_log.txt, output/d03e_mur_full/gap_report.csv
-## Notes: notes/d00_data_plan.md
 ## =====================================================================
 
 ## ---- 0. Configuration ----------------------------------------------------

@@ -1,13 +1,12 @@
 ## =====================================================================
 ## d02_aims_wa_daily.R
-## Project 1, empirical stage, step 2.
+## Empirical stage, step 2.
 ## Streams the 43 GB AIMS logger CSV straight out of the zip (no full
 ## extraction), keeps WA deployments only, and aggregates to daily values
 ## per deployment: all-day mean (UTC date), local-night mean (dated by the
 ## WA evening the night began), min, max, counts, split by QC flag. Runtime is long (roughly 1 to 3 hours); progress is printed.
 ## Inputs:  raw/aims/temp-logger-data.zip, processed/aims_wa_deployments.csv (from d01)
 ## Outputs: processed/aims_wa_daily.csv, output/d02_aims_daily/d02_log.txt
-## Notes: notes/d00_data_plan.md
 ## =====================================================================
 
 ## ---- 0. Configuration ----------------------------------------------------

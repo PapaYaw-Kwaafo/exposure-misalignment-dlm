@@ -1,13 +1,12 @@
 ## =====================================================================
 ## d03b_mur_test.R
-## Project 1, empirical stage, step 3b (test only).
+## Empirical stage, step 3b (test only).
 ## Tests NASA access to JPL MUR v4.1 (1 km SST) for ONE day at Clerke Reef,
 ## using NASA Harmony subsetting (only a small box is downloaded, not the
 ## global daily file). Requires a free NASA Earthdata login and token.
 ##   1. Create an account at https://urs.earthdata.nasa.gov
 ##   2. Profile -> Generate Token; copy it into a plain text file at TOKEN_FILE
 ## Outputs: raw/mur_test/*.nc, output/d03b_mur_test/d03b_log.txt
-## Notes: notes/d00_data_plan.md
 ## =====================================================================
 
 ## ---- 0. Configuration ----------------------------------------------------

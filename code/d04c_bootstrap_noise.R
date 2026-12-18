@@ -1,6 +1,6 @@
 ## =====================================================================
 ## d04c_bootstrap_noise.R
-## Project 1, empirical stage, step 4c.
+## Empirical stage, step 4c.
 ## Block bootstrap noise floor for the empirical lag operator of step 4b,
 ##     B = Sigma_W^{-1} Sigma_WX,  L = 42, Sigma_W from the paired days.
 ## Separates sampling noise in the estimated covariances from systematic
@@ -13,7 +13,7 @@
 ## d04 (harmonics fitted on each full series) and are not refitted.
 ## Inputs:  output/d04_error/paired_primary.csv (d04)
 ##          output/d04b_operator/curve_metrics.csv (d04b, consistency check)
-## Outputs: output/d04c_bootstrap/ (see notes/d04c_bootstrap_noise_notes.md)
+## Outputs: output/d04c_bootstrap/
 ## =====================================================================
 
 ## ---- 0. Configuration ----------------------------------------------------

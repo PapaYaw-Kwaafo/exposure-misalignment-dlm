@@ -1,12 +1,11 @@
 ## =====================================================================
 ## d01_aims_download_inspect.R
-## Project 1, empirical stage, step 1.
+## Empirical stage, step 1.
 ## Downloads the AIMS temperature logger archives, inspects their
 ## structure, and writes the Western Australian deployment table.
 ## Nothing is analysed here. The output tells us the file layout so that
 ## step 2 (logger daily series + OISST/CoralTemp/MUR extraction) can be
 ## written against the real column names.
-## Notes: notes/d00_data_plan.md
 ## =====================================================================
 
 ## ---- 0. Configuration ----------------------------------------------------

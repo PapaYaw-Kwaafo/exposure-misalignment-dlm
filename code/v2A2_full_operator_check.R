@@ -1,13 +1,12 @@
 ## =====================================================================
 ## v2A2_full_operator_check.R
-## Project 1, version 2 Stage A2.
+## Version 2 Stage A2.
 ## Tests the conjecture B = T_inf + R for AR(1) exposure and AR(1)
 ## classical error:
 ##   T_inf Toeplitz with entries c0 (m = 0), K theta^(|m|-1) (m != 0)
 ##   R in span{theta^i, theta^(L-i), e_0, e_L}, rank(R) <= 2
 ##   (rank 2 when phi_z != phi_u, 0 when equal; proof in notes Section 2)
 ##   Section 5: closed-form B_ik = t_|i-k| + g_i theta^k + g_(L-i) theta^(L-k)
-## Notes: notes/v2A2_full_operator.md
 ## =====================================================================
 
 ## ---- 0. Configuration ----------------------------------------------------

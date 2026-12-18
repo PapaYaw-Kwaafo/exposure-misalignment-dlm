@@ -1,6 +1,6 @@
 ## =====================================================================
 ## d04_error_characterisation.R
-## Project 1, empirical stage, step 4.
+## Empirical stage, step 4.
 ## Empirical characterisation of exposure error: logger point temperature X
 ## against gridded product W (OISST 25 km, CoralTemp 5 km, MUR 1 km).
 ## For each subsite x product x variant:
@@ -17,7 +17,7 @@
 ## specification: value series, depth rule, QC, date shift, day sample.
 ## Inputs:  processed/aims_wa_daily.csv (d02), processed/products_wa_daily.csv,
 ##          processed/product_cells.csv (d03, d03c)
-## Outputs: output/d04_error/ (see notes/d04_error_characterisation_notes.md)
+## Outputs: output/d04_error/
 ## =====================================================================
 
 ## ---- 0. Configuration ----------------------------------------------------

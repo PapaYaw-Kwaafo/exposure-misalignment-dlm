@@ -1,6 +1,6 @@
 ## =====================================================================
 ## d03_products_extract.R
-## Project 1, empirical stage, step 3.
+## Empirical stage, step 3.
 ## For every WA AIMS location (unique subsite lat/lon), extracts daily SST
 ## from three gridded products over the years the loggers were deployed:
 ##   OISST v2.1  0.25 deg  (local yearly NetCDF archive)
@@ -13,7 +13,6 @@
 ## Inputs:  processed/aims_wa_deployments.csv (from d01), OISST_DIR
 ## Outputs: processed/product_cells.csv, processed/products_wa_daily.csv,
 ##          output/d03_products/d03_log.txt
-## Notes: notes/d00_data_plan.md
 ## =====================================================================
 
 ## ---- 0. Configuration ----------------------------------------------------

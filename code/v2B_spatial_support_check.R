@@ -1,11 +1,10 @@
 ## =====================================================================
 ## v2B_spatial_support_check.R
-## Project 1, version 2 Stage B.
+## Version 2 Stage B.
 ## Lag distortion from spatial support mismatch: point exposure X versus
 ## cell-average exposure W, for a sum of separable space-time components
 ## (exponential in space, AR(1) in time), with optional AR(1) retrieval error.
 ## Checks Results B1 to B3 against direct solves and maps lambda_k.
-## Notes: notes/v2B_spatial_support.md
 ## =====================================================================
 
 ## ---- 0. Configuration ----------------------------------------------------
